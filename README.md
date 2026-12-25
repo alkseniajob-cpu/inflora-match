@@ -1,6 +1,6 @@
 # Inflora Match
 
-[Действующая версия](https://inflora-match.sagemoose16384.chatgpt.site/) · подбор авторов YouTube для рекламной кампании.
+[Действующая версия](inflora-match.h1n.ru) · подбор авторов YouTube для рекламной кампании.
 
 ## Запуск и проверка
 
