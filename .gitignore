@@ -1,0 +1,11 @@
+dist/
+site.tar.gz
+
+.env*
+.dev.vars*
+
+worker/index.js
+node_modules/
+*.sqlite*
+*.db
+*.pem

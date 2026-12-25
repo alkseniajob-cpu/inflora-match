@@ -1,0 +1,993 @@
+<!DOCTYPE html><html lang="ru"><meta charset=utf-8><meta name=viewport content="width=device-width, initial-scale=1"><title>Inflora — подбор авторов YouTube</title>
+<style>
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:25px}body{margin:0;color:#142e23;font:16px Arial,sans-serif;background:#fcfdf9}button,input,textarea,select{font:inherit;color:inherit}button,a{cursor:pointer;transition:.24s;text-decoration:none;color:inherit}button{border:none;background:none;padding:0}button:hover,a:hover{color:#328859}button:hover{transform:translateY(-2px)}.wrap{width:min(88%,1280px);margin:auto}header,.row,nav,.actions{display:flex;align-items:center;gap:18px;flex-wrap:wrap}header,.row{justify-content:space-between}header{height:94px;font-size:15px}nav{gap:36px}.brand{display:flex;align-items:center;font-size:32px;font-weight:bold;letter-spacing:-1.6px;gap:8px}.pill,.go,.outline{display:inline-flex;align-items:center;justify-content:center;gap:13px;border-radius:40px;background:#153e2c;color:white;padding:16px 23px;font-weight:500}.go{padding:18px 26px;background:#216746}.go:hover,.pill:hover{background:#31855a;color:white}.outline{background:transparent;color:inherit;border:1px solid #becfc3}header .pill{padding:13px 22px}.top{background:radial-gradient(ellipse 52% 85% at 77% 71%,#bde7bc 0%,#e0f5da99 57%,transparent 100%),linear-gradient(120deg,#fbfcf5,#eef8ef);overflow:hidden}
+.hero{display:grid;grid-template-columns:51% 49%;align-items:center;padding:clamp(55px,6vw,99px) 0 clamp(80px,8vw,130px)}.tag{display:inline-flex;align-items:center;gap:8px;background:#deefda;color:#286342;padding:9px 15px;border-radius:30px;font-size:14px}h1,h2,h3,p{margin:0}h1{font-size:clamp(55px,5.75vw,86px);letter-spacing:-.065em;font-weight:500;line-height:1.04;margin:25px 0 22px}i{font-family:Georgia,'Times New Roman',serif;color:#33825a;font-size:1.09em;letter-spacing:-.055em}p{color:#506158;line-height:1.55}.hero p{font-size:clamp(17px,1.35vw,21px);max-width:485px;margin-bottom:32px}.hero .actions{gap:25px}.art{position:relative;aspect-ratio:1.34;container-type:inline-size}.pic{background-image:url(/photo.png);background-size:300% 200%;background-position:var(--x) var(--y);aspect-ratio:2/3}.art .pic{position:absolute;width:37%;top:16%;border-radius:4cqw;border:4px solid white;box-shadow:0 12px 26px #173a2321;transition:.5s}.art .pic:hover{scale:1.04}.left{left:4%;transform:rotate(-13deg)}.right{right:1%;transform:rotate(13deg)}.art .main{width:46%;top:5%;left:29%;transform:rotate(3deg);overflow:hidden}.caption{position:absolute;inset:auto 0 0;background:linear-gradient(transparent,#071f13cc);color:white;padding:10cqw 3cqw 3cqw;font-size:3.3cqw;text-align:left}.caption small{display:block;margin-top:1cqw;font-size:2.4cqw}.stat{position:absolute;background:#fffffff5;box-shadow:0 10px 32px #19462c1a;border-radius:3cqw;padding:2.3cqw 3cqw;font-size:2.4cqw;animation:float 6s ease-in-out infinite}.score{right:1%;top:0;display:flex;align-items:center;gap:2cqw}.ring{background:radial-gradient(white 58%,transparent 60%),conic-gradient(#42a769 97%,#def5dd 0);width:10cqw;line-height:10cqw;text-align:center;border-radius:50%;font-weight:bold;font-size:3cqw}.er{bottom:2%;left:-4%;animation-delay:-3s}.er strong{font-size:4cqw}.er svg{width:14cqw;margin-left:2cqw}.stars{position:absolute;left:13%;top:-1%;width:11%;color:#348259}.orbit{position:absolute;width:123%;height:72%;top:18%;left:-10%;border:1.4px solid #fff;transform:rotate(-23deg);border-radius:50%}
+@keyframes float{50%{translate:0 -7px}}section{padding:68px 0}h2{font-size:clamp(32px,3.3vw,52px);font-weight:500;letter-spacing:-.05em}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:32px}.box{padding:26px;background:#edf6ea;border-radius:25px;line-height:1.5}.box h3{margin:14px 0 9px;font-size:22px;letter-spacing:-.03em}.num{font:italic 35px Georgia;color:#40835d}.circle{border:1px solid #cedacf;border-radius:50%;height:46px;width:46px;font-size:22px}.circle:hover{background:#deefda}.tile{background:white;border:1px solid #dfe8df;border-radius:24px;padding:20px;text-align:left}.avatar{width:72px;height:80px;border-radius:18px;flex-shrink:0}.tile .actions{flex-wrap:nowrap}small{font-size:14px;color:#607568;display:block;margin:6px 0}.caption small{color:white}footer{background:#173e2d;color:white;padding:40px 0}details{padding:24px 0;border-bottom:1px solid #dae4da}summary{cursor:pointer;font-size:20px}details p{margin-top:13px}.menu{display:none}
+dialog{border:none;border-radius:28px;color:inherit;width:min(94%,610px);padding:30px;max-height:90dvh}dialog::backdrop{background:#0b241876;backdrop-filter:blur(5px)}dialog h2{font-size:30px}dialog .row{margin-bottom:20px}dialog form, .stack{display:grid;grid-template-columns:minmax(0,1fr);gap:16px}input,select,textarea{width:100%;margin-top:6px;border:1px solid #cddcd1;padding:13px;border-radius:14px;background:white}label{font-size:14px}dialog .box{padding:18px}dialog .actions{gap:12px;margin-top:12px}dialog button{color:#216746}dialog .outline{padding:10px 15px}dialog.wide{width:min(96%,1020px)}table{border-collapse:collapse;font-size:14px}td,th{padding:12px;border:1px solid #dbe6dd;text-align:left}body:has(dialog[open]){overflow:hidden}
+@media(max-width:1000px){nav{display:none}.menu{display:block}.grid{grid-template-columns:1fr 1fr}.hero .actions{gap:15px}.hero .go{padding:16px}.hero{grid-template-columns:52% 48%}}
+@media(max-width:760px){header{height:76px}.brand{font-size:26px}.brand svg{width:32px}header .pill{display:none}.hero{display:flex;flex-direction:column;padding:34px 0 60px;gap:54px}.art{width:97%;max-width:490px}.hero h1{font-size:10.4vw}.hero p{font-size:16px;margin-bottom:23px}.hero .actions{font-size:14px}.grid{grid-template-columns:1fr}section{padding:40px 0}.tag{font-size:12px}dialog{padding:20px}.circle{width:38px;height:38px}.art .pic{border-width:3px}.hero .go{padding:15px 13px}.row{gap:10px}}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;animation:none!important;transition:none!important}}
+@media print{body>*:not(dialog),dialog button{display:none!important}dialog[open],dialog *{overflow:visible!important;max-height:none!important}dialog[open]{position:static;width:100%!important;padding:0}td,th{font-size:10px;padding:4px}body:has(dialog[open]){overflow:visible}@page{size:landscape}}
+body{font:500 15px/1.5 Montserrat,sans-serif}h1,h2,h3,b,strong,.brand,.go,.pill{font-weight:700}h1{font-size:clamp(38px,4.55vw,69px);line-height:1.13;letter-spacing:-.06em}i{font:inherit;color:#33825a}h2{font-size:clamp(30px,3vw,48px);line-height:1.13;margin:10px 0 16px}header{font-size:14px}nav{gap:26px}.hero p{font-size:clamp(15px,1.25vw,19px)}.hero{padding:5vw 0 7vw}.er{left:-7%;bottom:4%}.caption{font-size:2.9cqw;padding-left:4cqw}.caption small{font-size:2cqw}.stat{font-size:2.1cqw}.hero .actions{gap:18px}.kicker{color:#347653;letter-spacing:.13em;font-size:12px;font-weight:bold}.wrap{max-width:1320px}section{padding:76px 0}.cards{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;margin:22px 0}.creator{border:1px solid #dfe8de;border-radius:26px;overflow:hidden;text-align:left;background:white;transition:.3s}.creator:hover{transform:translateY(-5px);box-shadow:0 12px 28px #173a2314}.portrait{width:100%;aspect-ratio:1;background-size:400% 400%;position:relative;display:grid;place-items:center;overflow:hidden}.monogram{font-size:clamp(38px,6vw,86px);font-weight:bold;letter-spacing:-.09em;color:#ffffffda}.portrait em,.portrait u{font:500 12px Montserrat;position:absolute;top:15px;left:15px;background:#ffffffef;border-radius:50px;padding:8px 13px;text-decoration:none}.portrait u{top:auto;bottom:15px;background:#103427c9;color:white}.info{padding:17px}.info b{font-size:17px;letter-spacing:-.04em}.numbers{display:flex;justify-content:space-between;margin-top:12px;border-top:1px solid #ebefea;padding-top:12px;font-size:14px;font-weight:bold}.numbers small{font-size:10px;font-weight:500}.avatar{height:96px;width:96px;aspect-ratio:1}.pic.avatar{height:108px;width:72px}.avatar .monogram{font-size:30px}.filters{display:flex;gap:12px;margin-top:18px}.filters>*{margin:0;border-radius:40px;padding:12px 16px;min-width:0;font-size:14px}.filters input{flex:1.4}.filters select{flex:1}.band{background:radial-gradient(ellipse at 85% 20%,#c9efbc,transparent 58%),#e9f6ec}#brief{margin-top:30px;border-radius:32px;background:#ffffffed;padding:34px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}#brief label{font-weight:bold}#brief input,#brief select{font-weight:500;background:#f8faf7;padding:15px 12px;min-width:0}#brief details{grid-column:span 2;border:0;padding:12px 0}#brief summary{font-size:16px}#brief .go{align-self:start}article{border:1px solid #dce7de;padding:24px;border-radius:28px;display:flex;flex-direction:column;background:#f5f9f2}article header{height:auto}article header b{font-size:23px}article header span{font-size:13px;border:1px solid #becfc3;padding:6px 14px;border-radius:20px}.illustr{height:190px;display:grid;place-items:center;background:radial-gradient(ellipse,#ccebbe,transparent 68%)}.illustr>div{background:white;border-radius:20px;color:#276946;font-size:14px;line-height:2;font-weight:bold;padding:11px 22px;box-shadow:0 10px 22px #20502f17;transition:.4s}article:hover .illustr>div{scale:1.07}.illustr .dial{width:116px;height:116px;display:grid;place-items:center;border-radius:50%;font-size:24px;background:radial-gradient(white 57%,transparent 58%),conic-gradient(#389364 92%,white 0)}article h3{margin:0 0 10px;letter-spacing:-.04em;font-size:21px}.explain{display:grid;grid-template-columns:35% 1fr;gap:7%;border-top:1px solid #dae4da}.explain details{padding:19px 0}.explain summary{font-size:18px;list-style:none;font-weight:bold;display:flex;justify-content:space-between;gap:16px}.explain summary:after{content:'+';color:#33825a}.explain details[open] summary:after{content:'−'}.explain li{margin:13px 0;line-height:1.65}.example{background:#e8f4e4;padding:18px;border-radius:18px;margin-top:12px}.stack{overflow-wrap:anywhere}dialog .box{font-size:14px}dialog .box>div{flex-wrap:wrap}.wide table{font-size:12px}#tiles:empty:before{content:'Нет совпадений. Измените фильтры.'}
+@media(max-width:1140px){nav{display:none}.menu{display:block}.cards{grid-template-columns:repeat(2,minmax(0,1fr))}#brief{grid-template-columns:1fr 1fr}.grid{grid-template-columns:repeat(3,1fr);gap:10px}article{padding:17px}.hero .actions{font-size:13px}}
+@media(max-width:760px){.hero{padding:35px 0 65px}.hero h1{font-size:8.45vw}.hero .actions{gap:10px}.art{width:93%}.er{left:-6%}.filters{display:grid;grid-template-columns:1fr 1fr;gap:7px}.filters>*{font-size:12px;padding:11px 7px}.filters input{grid-column:1/-1}.filters select:last-child{grid-column:1/-1}.cards,.grid,.explain,#brief{grid-template-columns:minmax(0,1fr);gap:14px}#brief{padding:20px}#brief details{grid-column:auto}.illustr{height:150px}.cards{margin-bottom:12px}#authors .actions{gap:8px}section{padding:48px 0}.explain summary{font-size:16px}.hero .go{padding:15px}.info{padding:20px}.numbers small{font-size:12px}.monogram{font-size:78px}header .actions{gap:12px}.hero .actions a{font-size:12px}.caption{padding-left:5cqw}}
+#accessInfo{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-top:18px;font-size:14px;color:#24543d}#accessInfo span{display:grid;place-items:center;width:28px;height:28px;color:white;background:#26764e;border-radius:50%;font-weight:700}.link{text-decoration:underline;text-underline-offset:4px;color:#21593c;font-weight:700}.plan{background:linear-gradient(115deg,#113e2b,#245c40);color:#fff;border-radius:22px;padding:20px}.plan>div{display:flex;flex-wrap:wrap;gap:14px;justify-content:space-between;margin:14px 0;font-size:12px;color:#d1ebd8}.plan b{display:block;color:white;font-size:18px}.plan small{color:#d1ebd8;font-size:11px}.plan strong{color:#c3ef99}.plan+details{padding-top:0}.portrait{background-size:cover}.portrait.avatar{flex-shrink:0}.stack .box .actions{align-items:center}
+#brief #importBox{min-width:0}#brief #importBox[open]{grid-column:1/-1;padding-bottom:0}#brief:has(#importBox[open])>.go{grid-column:-2/-1}
+#fileFlag{font-size:12px;color:#26794d}.csvPanel{margin-top:16px;background:linear-gradient(115deg,#f1f8ee,#f9fcf7);padding:clamp(16px,2.4vw,30px);border:1px solid #dbead8;border-radius:22px;font-size:14px}.csvPanel svg{width:20px;height:20px;flex-shrink:0;fill:none;stroke:currentColor;stroke-width:1.75;stroke-linecap:round;stroke-linejoin:round}.csvTools,.picker{display:flex;align-items:center;gap:16px;flex-wrap:wrap}.csvTools{margin:18px 0 24px}.csvTools a,#fileButton{display:inline-flex;align-items:center;justify-content:center;gap:9px;font-weight:700;color:#205d40}.csvTools .prepLink,#fileButton{border-radius:40px;padding:13px 20px;transition:.2s}.csvTools .prepLink{background:#d5eecf;border:1px solid #bfdfb9}.prepLink:hover{background:#c4e7bc}#sheetLink:hover,#clearCsv:hover{text-decoration:underline}.csvSteps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;padding:0;list-style:none;counter-reset:step}.csvSteps li{counter-increment:step}.csvSteps li:before{content:counter(step);display:grid;place-items:center;background:#e0efdc;color:#22583d;border-radius:50%;width:28px;height:28px;margin-bottom:9px;font-weight:700}.csvSteps p{margin:5px 0 0;font-size:13px}#brief .columns summary{font-size:14px;color:#306346}#keyList{display:grid;grid-template-columns:max-content 1fr;gap:7px 16px}#keyList dt{font-weight:bold}#keyList dd{margin:0}.picker{padding:16px;background:white;border-radius:18px;border:1px dashed #99b79e;margin-top:8px}.picker label{position:relative;cursor:pointer}#brief #csv{position:absolute;inset:0;margin:0;padding:0;opacity:0;cursor:pointer;height:100%}#csv::file-selector-button{cursor:pointer}#fileButton{color:white;background:#216746}.picker label:hover #fileButton{background:#307f54}#csv:focus-visible+#fileButton{outline:3px solid #86bc8f;outline-offset:3px}#fileState{color:#516859;overflow-wrap:anywhere;flex:1;min-width:140px}#fileState.invalid{color:#99342a}#clearCsv{color:#286342;font-size:13px}
+@media(max-width:850px){.csvSteps{grid-template-columns:1fr;gap:16px}.csvSteps li{padding-left:38px;position:relative}.csvSteps li:before{position:absolute;left:0}.csvTools .prepLink{border-radius:18px;padding:12px 14px}.csvTools,.picker{gap:12px}#brief:has(#importBox[open])>.go{grid-column:1/-1}.csvPanel{font-size:13px}}
+footer{padding:60px 0 25px;background:radial-gradient(ellipse at 92% 10%,#295941,transparent 58%),#11392a}.footgrid{display:grid;grid-template-columns:1.15fr 1fr auto;gap:40px;padding-bottom:38px}.footgrid h3{margin:8px 0 16px;font-size:17px}.footgrid p,#teamNames{color:#c6ddce;font-size:14px;max-width:320px;margin:12px 0}.footgrid a:hover,.footbottom a:hover,.footbottom button:hover{color:#bbedb3}.footbottom{border-top:1px solid #ffffff36;padding-top:22px;font-size:13px;color:#c6ddce}.footbottom span{margin-right:auto}.feedbackBtn{padding:15px 20px;border-radius:32px;background:#d3f0c9;font-weight:700;color:#173e2d}.feedbackBtn:hover{background:#e8fbe1;color:#15462c}.starsForm{border:0;padding:0;margin:0;font-size:14px}.starsForm>div{display:flex;align-items:center;gap:6px}.starsForm label{position:relative;cursor:pointer}.starsForm input{position:absolute;inset:0;opacity:0;cursor:pointer;margin:0;height:100%}.starsForm span{display:block;color:#b9ccbe;font-size:32px;line-height:1.3}.starsForm span.on,.starsForm label:hover span,.starsForm label:has(~label:hover) span{color:#2c8552}.starsForm input:focus-visible+span{outline:2px solid #267647}.starsForm output{margin-left:8px}.notice{padding:18px;border-radius:16px;background:#fff6e6;color:#82510b}.notice p{font-size:14px;color:#634d2d;margin-top:6px}#fbError:empty{display:none}#fbError{color:#99342a}#feedbackForm button:disabled{opacity:.6}@media(max-width:920px){.footgrid{grid-template-columns:1fr;gap:18px}.footbottom{gap:16px}footer{padding-top:35px}}
+.matchPanel h3{margin:2px 0 12px;font-size:19px;letter-spacing:-.04em}.matchGrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.matchItem{border:1px solid #dfebdc;background:linear-gradient(130deg,#f0f8ec,#fafcf7);border-radius:18px;padding:15px}.matchItem:last-child:nth-child(odd){grid-column:1/-1}.matchTitle{display:flex;align-items:center;gap:7px;color:#326344;font-weight:700;font-size:12px}.matchTitle svg{flex-shrink:0}.matchItem strong{display:block;color:#15462d;font-size:19px;line-height:1.25;letter-spacing:-.035em;margin:10px 0 6px}.matchItem p{font-size:13px;line-height:1.5}.points{padding:10px 0 15px}.points summary{font-size:15px;font-weight:bold}.points .box{margin-top:12px}@media(max-width:550px){.matchGrid{grid-template-columns:1fr}.matchItem{padding:14px}.matchItem strong{margin:6px 0 3px;font-size:17px}}
+#youtube{scroll-margin-top:90px;padding-block:32px}#youtube .csvPanel{border-radius:28px}#ytScan input,#ytscan input{margin:0;min-width:0}#ytscan{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:10px;margin:20px 0 10px}.ytHead{display:flex;align-items:center;gap:13px}.ytGrid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:18px 0}.ytGrid b{font-size:clamp(16px,2vw,24px)}.ytBox{background:white;margin:16px 0;overflow-wrap:anywhere}.ytBox details{margin-bottom:10px}#ytpool{padding:15px;background:#e1f5de;border-radius:16px;margin:12px 0}#ytout{color:#226642}@media(max-width:620px){#ytscan,.ytGrid{grid-template-columns:1fr}.ytGrid>div{display:flex;align-items:center;justify-content:space-between}}
+.insight{margin:18px 0;background:linear-gradient(140deg,#e8f5e9,#f7faee);padding:clamp(12px,2vw,24px);border-radius:22px}
+.insight .bars{display:flex;align-items:end;gap:clamp(2px,.45vw,6px);height:128px;border-bottom:1px solid #adcebd;background:repeating-linear-gradient(0deg,transparent 0 31px,#cee5d6 31px 32px)}
+.bars button{position:relative;flex:1;min-width:0;height:100%;padding:0;border:0;background:transparent;box-shadow:none}
+.bars button:after{content:'';position:absolute;inset:auto 0 0;height:var(--size);background:#5a997e;border-radius:6px 6px 0 0}
+.bars button:last-child:after,.bars button:hover:after,.bars button:focus:after{background:#174e37}
+.points{margin-block:12px}.points small[hidden]{display:none}.metricCards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,185px),1fr));gap:10px;margin:18px 0}
+.metricCards details{background:#ffffffdb;border-radius:16px;border:0;padding:15px;margin:0}.metricCards summary{display:block;font-size:13px;color:#43715c}.metricCards strong{display:block;font-size:23px;margin-top:8px;color:#163d30}.metricCards small{margin-top:9px}
+#brief #youtube{grid-column:1/-1;min-width:0;padding:0;scroll-margin-top:100px}
+#brief #youtube .csvPanel{margin:0;border-radius:22px}
+#brief #youtube h3{margin:8px 0;font-size:clamp(21px,3vw,28px)}
+#brief #youtube details{grid-column:auto}
+#brief #youtube .metricCards details{padding:14px}
+#brief #youtube .metricCards summary{font-size:13px}
+#brief #ytref{margin:0;background:white;width:100%}
+#brief #ytload{align-self:stretch}
+#brief #importBox[hidden]{display:none}
+#brief:has(#importBox[hidden])>button.go{grid-column:1/-1;justify-self:end}
+#brief #ytlist:empty{display:none}
+#brief #ytDemo summary{font-size:14px;color:#326a50}
+@media(max-width:620px){#brief #ytload,#brief>button.go{width:100%}#brief #youtube .csvPanel{padding:14px}}
+#authors .catalogEmpty{grid-column:1/-1;border-radius:24px;text-align:center;padding:36px 18px;background:#f2f8ef}
+.catalogLabel{display:block;color:#30684e;margin:5px 0;overflow-wrap:anywhere;font-size:12px}
+#authors :disabled{opacity:.45;cursor:default}
+@media(min-width:761px){#filters input{flex:2.1}}
+#filters input:focus{outline:2px solid #418363;outline-offset:2px}
+#discoverPanel{border-radius:18px;padding:18px;background:#ffffffdb;margin-top:15px}.discGrid{display:grid;gap:12px;grid-template-columns:2fr 1fr 1fr;margin-bottom:18px}.discGrid label{min-width:0}#discoverPanel small{margin:12px 0}#discMsg:empty{display:none}@media(max-width:680px){.discGrid{grid-template-columns:1fr 1fr}.discGrid label:first-child{grid-column:1/-1}}.bm{background:linear-gradient(120deg,#eff8ef,#f8fbe9);padding:18px;border-radius:20px;margin:16px 0;overflow-wrap:anywhere}.bm strong{font-size:26px;color:#175c40}.bmBar{height:7px;background:#dce9d9;border-radius:8px;margin:10px 0}.bmBar i{display:block;border-radius:8px;background:linear-gradient(90deg,#398a66,#83b956);height:100%}.bmLine{font-size:14px;padding:10px 0;border-bottom:1px solid #dce9d9}.bmLine small{display:block;margin:4px 0}.bmLine a{text-decoration:underline;text-underline-offset:3px}.bm details p{font-size:13px}.bm details summary{font-size:14px}
+.ytShelf{background:linear-gradient(135deg,#edf9ee,#f6f9f2);padding:clamp(12px,3vw,24px);border-radius:24px;min-width:0;overflow-wrap:anywhere}.ytShelf>.row{flex-wrap:wrap;gap:8px}.ytShelf .box{background:white;margin-top:12px}.ytShelf summary small{display:block;margin-top:6px}.ytShelf details[open]>summary{margin-bottom:14px}.ytShelf .ytHead{margin-top:14px}.ytShelf [data-ytslot]{min-width:0}.ytThemes{display:grid;gap:10px;padding:18px;margin:14px 0;background:#fff;border:1px solid #dde9df;border-radius:18px;font-size:15px;overflow-wrap:anywhere}
+.ytThemes>b:not(:first-child){margin-top:9px}
+.ytThemes small,.bm .bmLine small{display:block;line-height:1.55;margin:3px 0;color:#466154;font-size:13px}
+.ytTopic{display:grid;grid-template-columns:1fr auto;gap:6px;font-size:13px}
+.ytTopic div{grid-column:1/-1;background:#eff3ee;height:7px;border-radius:9px}
+.ytTopic i{display:block;height:100%;background:linear-gradient(90deg,#398564,#99c49e);border-radius:9px}
+.ytPills,.bmKey{display:flex;align-items:center;flex-wrap:wrap;gap:7px}
+.bmKey{justify-content:space-between;margin-bottom:7px}
+.ytPills span,.bmKey span{padding:5px 10px;border-radius:14px;background:#e0f1e6;color:#20583c;font-size:12px;font-weight:600}
+.bmKey .none{background:#fff;color:#52645b}.bmKey .near{background:#fff2d2;color:#744a0c}
+.bm .bmLine{padding:14px 0}.bm details{margin-top:12px}.bmLine a{display:block;margin-top:5px}
+@media(max-width:540px){.ytThemes,.bm{padding:12px}.bm>.row{flex-wrap:wrap}}
+.discOptions{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.discOptions :is(select,input){width:100%;min-width:0;margin:6px 0 0}.discOptions input:disabled{opacity:.46}.discOptions label{min-width:0;font-size:14px}.apFacts{background:linear-gradient(135deg,#f7fcff,#eef7f2)}#discoverPanel h4{margin:22px 0 6px}@media(max-width:560px){.discOptions{grid-template-columns:1fr}}
+.realPic{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}#tiles .portrait{background:linear-gradient(135deg,#d8edcf,#548c71)}#tiles .creator{display:flex;flex-direction:column;min-width:0}#tiles .info{width:100%;overflow-wrap:anywhere;display:flex;flex-direction:column;flex:1}#tiles .numbers{margin-top:auto;gap:4px;flex-wrap:wrap}#tiles .catalogLabel{margin-bottom:14px}#catalogDate{color:#486356;max-width:850px;font-size:14px}
+.ytCover,.ytMini{display:inline-grid;place-items:center;position:relative;overflow:hidden;background:linear-gradient(135deg,#d8edcf,#548c71);color:#163d2d;font-size:21px;font-weight:700}.ytCover{position:absolute;inset:0;font-size:60px}.ytMini{height:54px;width:54px;flex:none;border-radius:50%;vertical-align:middle}summary .ytMini{height:38px;width:38px;margin-right:10px}.ytMini img,.ytCover img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.selectionRules{font-size:14px;color:#315641;margin:8px 0 20px;max-width:840px}.selectionRules summary{cursor:pointer;font-weight:700}.selectionRules p{line-height:1.6}
+[hidden]{display:none!important}
+.art .pic{padding:0;overflow:hidden;background:#c8e7d6;aspect-ratio:4/5}
+.art .main{top:10%}.art .caption{width:100%;background:linear-gradient(transparent,#071f13ed);overflow-wrap:anywhere}
+.art .caption b{display:block;text-overflow:ellipsis;overflow:hidden;white-space:nowrap}
+.art .pic:hover{z-index:3}.art .pic:focus-visible{z-index:4}
+.pickTile{min-width:0;display:grid;grid-template-rows:1fr auto;gap:9px}
+.pickTile .creator{width:100%;min-width:0}.quick{padding:12px;border-radius:18px;background:#e3f4e6;color:#155337;font-weight:700}
+.quick:hover,.quick.active{background:#18583e;color:white}
+#selection{display:flex;align-items:center;gap:16px;flex-wrap:wrap;margin:16px 0}
+#brief>.stage,#brief>#importBox,#brief>#options,#brief>button.go{grid-column:1/-1}
+.stage{padding-top:16px;border-top:1px solid #dee7dd}
+.stage h3,.flow h3{margin:10px 0;font-size:22px}
+#brief>.go{justify-self:start}
+#brief details#options{border-block:1px solid #e2ece3;padding:18px 0}
+.extra,.flow{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:18px}
+.flow article{border-radius:26px;background:linear-gradient(140deg,#eff8ed,#e2f2e9);padding:28px}
+.flow p{margin-bottom:0}.choice{display:flex;gap:12px;flex-wrap:wrap;align-items:center;background:white;border:1px solid #d8e7dd;border-radius:18px;padding:14px;margin:8px 0}
+.choice>div{flex:1 1 200px;overflow-wrap:anywhere}.choice small{display:block;margin-top:5px}
+#ytlist:empty{display:none}#ytout:not(:empty){display:block;padding:12px 0;font-weight:700}
+#brief label,.stack>*,.flow article{min-width:0;overflow-wrap:anywhere}
+@media(max-width:850px){.flow,.extra{grid-template-columns:minmax(0,1fr)}.flow article{padding:20px}.choice{gap:8px}.choice>div{flex:1 1 55%}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important;animation:none!important}}
+#brief .weights{grid-column:1/-1;padding:18px;border-radius:20px;background:linear-gradient(120deg,#e6f6e6,#eff6ec)}.weightGrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(158px,1fr));gap:8px;margin:12px 0}.weightGrid span{display:flex;justify-content:space-between;gap:5px;background:#ffffffbf;border-radius:12px;font-size:13px;padding:10px}.weights small,.bm small{display:block;margin:8px 0;line-height:1.55}.bmLine{overflow-wrap:anywhere}.bmKey{flex-wrap:wrap}#kitForm textarea{width:100%}
+</style>
+<div class=top><header class=wrap><a class=brand href="#"><svg width="40" height="40" viewBox="-21 -21 42 42" id=flower></svg>Inflora</a><nav><a href="#authors">Каталог</a><a href="#build">Бриф</a><a href="#how">Как это работает</a><a href="#faq">Методика</a></nav><div class=actions><button id=account onclick="cab()">Войти</button><button class=pill onclick="start()">К брифу ↗</button><button class=menu onclick="show('Меню',document.querySelector('nav').innerHTML.replaceAll('<a ','<a onclick=dlg.close() '))">☰</button></div></header>
+<main class="wrap hero"><div><span class=tag>✦ &nbsp; Подбор авторов YouTube</span><h1>Найдите автора<br><i>для бренда</i></h1><p>Выберите каналы, сравните просмотры и узнайте, как темы видео связаны с вашим продуктом и интересами аудитории.</p><div class=actions><button class=go onclick="location.hash='authors';document.getElementById('authors').scrollIntoView()">Открыть каталог →</button><a href="#youtube">Добавить ссылку ↗</a></div></div>
+<div class=art><div class=orbit></div><svg class=stars viewBox="0 0 80 80" fill="currentColor"><path d="M30 0Q31 34 60 36Q32 37 30 72Q28 38 0 36Q28 34 30 0M64 0Q65 15 79 16Q65 18 64 34Q63 18 49 16Q63 15 64 0"/></svg><div id=pics></div></div></main></div>
+<section id=authors class=wrap><div class=row><div><span class=kicker id=catalogTitle>КАТАЛОГ · YOUTUBE</span><h2>Каталог авторов</h2></div><div class=actions><button class=circle aria-label=Назад onclick="slide(-1)">←</button><button class=circle aria-label=Вперёд onclick="slide(1)">→</button></div></div>
+<p id=catalogDate></p><details class=selectionRules><summary>Как пополняется и обновляется каталог?</summary><p>Добавьте ссылку на публичный канал или видео в бриф. Канал появится в общем поиске. Повторная ссылка обновит карточку без дубля. Бриф и данные пользователя не публикуются.</p><p>В начале списка — активные авторы. Если публикаций стало меньше двух за 30 дней, канал остаётся в общем списке. Для автоматического поиска новых авторов дополнительно учитываем просмотры, язык и тематику.</p><p>При открытии аналитики запрашиваем до 30 последних публикаций YouTube, включая Shorts. В каталоге обновляем данные партиями при посещении сайта, если с проверки прошли сутки. Дата на карточке показывает последнюю проверку. Недоступные каналы могут временно не отображаться.</p></details><label style="display:flex;align-items:center;gap:10px;margin:16px 0"><input style="width:18px;height:18px;margin:0;accent-color:#176442" id=onlyActive type=checkbox onchange="slide(0)">Только активные · от 2 публикаций за 30 дней</label><div class=filters id=filters></div><div id=selection><a href="#build" class=link id=toBrief>К брифу →</a><small id=quickMsg role=status>Откройте карточку для аналитики или добавьте канал сразу.</small></div><div class=cards id=tiles></div><div class=row><small id=range aria-live=polite></small><div class=actions><select id=pageJump aria-label="Страница каталога" style="width:auto;padding:8px 12px;margin:0" onchange="jumpTo(+this.value)"></select><button onclick="jumpTo(offset+1)">Следующие авторы →</button></div></div></section>
+<div class=band><section class=wrap id=build><div class=row><div><span class=kicker>БРИФ КАМПАНИИ</span><h2>Сравните каналы</h2><p>Выберите авторов и опишите продукт. Для Brand Match понадобятся материалы от автора.</p></div></div><div id=accessInfo aria-live=polite></div><div id=youtube><div class=csvPanel><span class=kicker>01 · КАНАЛЫ YOUTUBE</span><h3>Кого сравниваем?</h3><p>Выберите до 15 каналов <a href="#authors"><b>в каталоге</b></a> или добавьте по одной ссылке на канал, видео или Shorts.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<small>Добавляя ссылку, вы пополняете общую базу YouTube. Публичный канал останется в каталоге даже при снижении активности. Ваш бриф остаётся закрытым.</small><div id=ytscan><input id=ytref aria-label="Ссылка YouTube или @имя" maxlength=500 placeholder="youtube.com/@имя или ссылка на видео" autocapitalize=off spellcheck=false><button type=button class=go id=ytload>Добавить канал →</button></div>
+<small role=status id=ytout></small><div hidden id=ytpool aria-live=polite></div><div id=ytlist></div><details id=advanced><summary>Расширенный поиск через Apify</summary><div id=discInvite hidden><button type=button class=outline onclick="auth(false,'goDiscovery')">Войти для поиска через Apify →</button><small>Фильтры по тематике, стране, аудитории и вовлечённости.</small></div><div id=discoverPanel hidden><h3>Поиск блогеров · Apify</h3><p>Укажите тему или оставьте запрос пустым, чтобы использовать тему или продукт из брифа. Поиск по ссылке ниже работает отдельно через YouTube.</p><div class=discGrid><label>Запрос<input id=discTopic maxlength=80 placeholder="Например, уход за кожей"></label><label>Подписчики от<input id=discMin inputmode=numeric value=5000></label><label>До<input id=discMax inputmode=numeric value=50000></label></div><div class=discOptions><label>Страна канала<select data-filter=creatorLocations><option value="">Любая</option><option value="Russia">Россия</option><option value="Kazakhstan">Казахстан</option><option value="Belarus">Беларусь</option><option value="Ukraine">Украина</option><option value="Armenia">Армения</option><option value="Georgia">Грузия</option><option value="Uzbekistan">Узбекистан</option><option value="Kyrgyzstan">Кыргызстан</option><option value="Azerbaijan">Азербайджан</option><option value="Turkey">Турция</option><option value="United Arab Emirates">ОАЭ</option><option value="United States">США</option><option value="United Kingdom">Великобритания</option><option value="Germany">Германия</option><option value="France">Франция</option><option value="Spain">Испания</option><option value="Italy">Италия</option><option value="Canada">Канада</option><option value="India">Индия</option><option value="Brazil">Бразилия</option><option value="Japan">Япония</option><option value="South Korea">Южная Корея</option><option value="Poland">Польша</option><option value="Netherlands">Нидерланды</option><option value="Australia">Австралия</option></select></label><label>Минимальный ER, %<input data-filter=engagementRateMin inputmode=decimal placeholder="Например, 2,5"></label><label>Язык канала<select data-filter=creatorLanguage><option value="">Любой</option><option value=ru>Русский</option><option value=en>Английский</option><option value=kk>Казахский</option><option value=uk>Украинский</option><option value=fr>Французский</option><option value=de>Немецкий</option><option value=es>Испанский</option><option value=pt>Португальский</option></select></label><label>Сначала показывать<select data-filter=sortBy><option value=best_match>Ближе к теме</option><option value=engagement_rate>Выше ER</option><option value=avg_views>Больше просмотров</option><option value=avg_likes>Больше лайков</option><option value=followers>Больше подписчиков</option></select></label></div><h4>Аудитория канала</h4><small>Каждая доля применяется к отдельной группе. Например, минимум 30% зрителей из России и минимум 20% зрителей в возрасте 18–24 лет.</small><div class=discOptions><label>Страна зрителей<select data-filter=audienceLocations><option value="">Любая</option><option value="Russia">Россия</option><option value="Kazakhstan">Казахстан</option><option value="Belarus">Беларусь</option><option value="Ukraine">Украина</option><option value="Armenia">Армения</option><option value="Georgia">Грузия</option><option value="Uzbekistan">Узбекистан</option><option value="Kyrgyzstan">Кыргызстан</option><option value="Azerbaijan">Азербайджан</option><option value="Turkey">Турция</option><option value="United Arab Emirates">ОАЭ</option><option value="United States">США</option><option value="United Kingdom">Великобритания</option><option value="Germany">Германия</option><option value="France">Франция</option><option value="Spain">Испания</option><option value="Italy">Италия</option><option value="Canada">Канада</option><option value="India">Индия</option><option value="Brazil">Бразилия</option><option value="Japan">Япония</option><option value="South Korea">Южная Корея</option><option value="Poland">Польша</option><option value="Netherlands">Нидерланды</option><option value="Australia">Австралия</option></select></label><label>Доля из страны, от %<input inputmode=numeric data-filter=audienceLocationMinShare value=20 disabled></label><label>Возраст зрителей<select data-filter=audienceAge><option value="">Любой</option><option>18-24</option><option>25-34</option><option>35-44</option><option>45-64</option></select></label><label>Доля возраста, от %<input inputmode=numeric data-filter=audienceAgeMinShare value=20 disabled></label><label>Пол зрителей<select data-filter=audienceGender><option value="">Любой</option><option value=female>Женщины</option><option value=male>Мужчины</option></select></label><label>Доля группы, от %<input inputmode=numeric data-filter=audienceGenderMinShare value=50 disabled></label></div><small>В Apify передаются запрос и выбранные фильтры. Чем больше условий, тем меньше результатов. До 3 поисков в сутки на аккаунт с интервалом в минуту.</small><button type=button id=discoverBtn class=go>Найти до 5 каналов →</button><p role=status id=discMsg></p></div></details></div></div>
+<div id=holder></div></section></div>
+<section class=wrap id=how><span class=kicker>ОТ ИДЕИ ДО СПИСКА АВТОРОВ</span><h2>Как это работает</h2>
+<div class=flow><article><span class=kicker>01 · КАТАЛОГ</span><h3>Выберите авторов</h3><p>Отфильтруйте каналы по тематике и размеру. Если знаете автора, вставьте ссылку в бриф.</p></article><article><span class=kicker>02 · БРИФ</span><h3>Задайте контекст</h3><p>Напишите, что продвигаете и чем интересуются покупатели. Для оценки добавьте материалы автора. Без них можно сравнить статистику каналов.</p></article><article><span class=kicker>03 · ОТЧЁТ</span><h3>Сравните результаты</h3><p>Отметьте каналы для сравнения. Скачайте таблицу для Excel или сохраните отчёт в PDF через печать.</p></article></div></section>
+
+
+
+
+<section class="wrap explain" id=faq><div><span class=kicker>МЕТОДИКА INFLORA</span><h2>Что стоит<br>за подбором</h2><p>Откуда берутся цифры и как читать рекомендации.</p></div><div>
+<details open><summary>Что показывает Brand Match?</summary><p>Оценка Inflora показывает сходство с брифом. Для неё используем материалы от автора. Автоматический анализ через YouTube API требует одобрения проекта. Балл не прогнозирует продажи.</p><p>В режиме «Баланс» продукт получает 20%, тема и интересы по 15%, вовлечённость, просмотры и стабильность по 10%, регулярность, динамика, формат и ограничения по 5%. Другие приоритеты меняют веса в брифе.</p><button class=link onclick="example42()">Сравнить приоритеты на примере ↗</button></details>
+<details><summary>Как проверить расчёт?</summary><p>Умножаем каждый результат от 0 до 100 на его вес, складываем и делим на сумму весов известных критериев. Неизвестные пропускаем. Для оценки нужно хотя бы одно текстовое условие с данными. Чем меньше покрытие, тем меньше оснований для сравнения.</p><p>Для продукта, тематики и интересов берём лучшее совпадение слов или их основ. Связанная тема даёт полный балл по тематике и половину по двум другим критериям. Интересы предполагаем по тексту. Для формата ищем подтверждение в списке автора или текстах. Ограничения проверяем по буквальным фразам через запятую. Любое упоминание даёт ноль по этому критерию. Конкуренты отмечаются отдельно.</p><p>ER — лайки и комментарии, делённые на просмотры роликов с полными данными, в процентах. Для ER и средних просмотров берём долю от цели, максимум 100%. Регулярность — до двух публикаций за 30 дней. Стабильность — доля роликов в пределах 50–150% медианы. Динамика сравнивает новые и старые ролики поровну, без центрального при нечётном числе. Без изменения даём 50 баллов, рост на 50% даёт 100, падение на 50% даёт 0. Возраст видео может влиять на сравнение.</p></details>
+<details><summary>Почему цифры могут различаться?</summary><p>Дата проверки указана на карточке. Среднее рассчитываем по доступным просмотрам среди последних 30 публикаций, включая Shorts. При открытии канала запрашиваем свежие данные. Просмотры могут расти после проверки. Сохранённый отчёт отражает данные на момент подбора.</p><p>Просмотры могут включать повторные воспроизведения. Уникальный охват, географию зрителей, долю реальных подписчиков и цену интеграции уточните у автора.</p></details>
+<details><summary>Как считается Match Score для CSV?</summary><p>Для таблицы используем только введённые вами показатели. Складываем оценки с учётом весов и округляем.</p>
+<ol><li><b>Аудитория · 25%</b> — 40 баллов за совпадение региона, 40 за общее ключевое слово в описаниях аудитории и до 20 за указанную долю реальных подписчиков (процент делим на 5 и округляем).</li><li><b>Контент · 25%</b> — 60 за тематику и 40 за платформу. Если выбираете «Любая», получаете все баллы за этот параметр.</li><li><b>Бренд · 15%</b> — 70 за пересечение слов бренда или продукта с темой или аудиторией автора, 30 за совпадение тематики. Сравниваем первые пять символов слов длиной от трёх знаков.</li><li><b>Вовлечённость · 15%</b> — до 60 за ER и до 40 за просмотры. ER делим на 5%, средние просмотры — на цель брифа. Каждую долю ограничиваем единицей, умножаем на её баллы и округляем сумму.</li><li><b>Бюджет · 20%</b> — если цена укладывается в лимит, ставим 100. Иначе делим лимит на цену и умножаем на 100. Например, 30 000 ₽ при цене 40 000 ₽ дают 75 баллов.</li></ol><p>Пример расчёта для пяти оценок по порядку</p><div class=example>80 × 0,25 + 100 × 0,25 + 70 × 0,15 + 90 × 0,15 + 75 × 0,20 = <b>84%</b></div><p>Сортируем по итоговому баллу. Даже в первой пятёрке могут оказаться авторы с неподходящей ценой или регионом. Проверьте отмеченные расхождения.</p></details>
+
+<details><summary>Сколько стоит подбор?</summary><p>Подбор бесплатный. Без регистрации доступен один подбор в этом браузере. После входа можно создавать новые подборки и сохранять аналитику в кабинете. Поиск через внешние сервисы зависит от доступных лимитов. Размещение вы согласуете с автором отдельно.</p></details></div></section>
+<footer><div class=wrap><div class=footgrid>
+<div><a href="#" class=brand><svg width=40 height=40 viewBox="-21 -21 42 42" id=footflower></svg>Inflora</a><p>Помогаем брендам находить авторов и сравнивать каналы YouTube.</p></div>
+<div><h3>Команда проекта</h3><div id=teamNames>Команда Inflora</div><a href="mailto:inflora.match@gmail.com">inflora.match@gmail.com</a></div>
+<div><h3>Как сделать Inflora лучше?</h3><button class=feedbackBtn onclick="feedback()">Предложить улучшение ↗</button></div>
+</div><div class="row footbottom"><span>© 2026 Inflora</span><button onclick="support()">Поддержка ↗</button><a href="#">Наверх ↑</a></div></div></footer>
+
+<dialog id=dlg></dialog><script>
+flower.innerHTML=Array.from({length:10},(_,i)=>'<ellipse cy="-10" rx="4.3" ry="10" transform="rotate('+i*36+')" fill="#30845b"/>').join('')
+
+footflower.innerHTML=flower.innerHTML.replaceAll("#30845b","#bce9ae")
+let db={},cur,offset=0,chosen=[],back,adminMode=false
+const esc=x=>String(x??'').replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;'), money=n=>Number(n).toLocaleString('ru')+' ₽',topics=['Лайфстайл','Мода','Технологии','Еда','Спорт','Красота'],nets=['YouTube'],names=['Пример подбора','София Орлова','Марк Волков','Лера Белова','Денис Соколов','Аня Ким','Рита Светлова','Лиза Зайцева','Никита Панов','Диана Рой','Максим Власов','Юля Ли','Маша Лесная','Полина Котова','Илья Смирнов']
+function pic(i,cls='',inside=''){i=Number(i)||0;return '<div class="pic '+cls+'" style="--x:'+i%3*50+'%;--y:'+Math.floor(i/3)*100+'%">'+inside+'</div>'}
+
+let seed=621,rand=n=>{seed=seed*16807%2147483647;return seed%n}
+const first=['Анна','Илья','София','Марк','Лера','Алина','Артур','Лиза','Рита','Антон','Катя','Максим','Юлия','Диана','Иван','Лена'],last='Миронов Волков Беляев Зайцев Орлов Иванов Соколов Панов Власов Котов'.split(' ')
+const demo=Array.from({length:100},(_,i)=>{
+let j=i%16,t=i<16?[1,4,5,2,3,1,2,4,0,3,5,4,0,0,2,1][i]:[0,1,4,2,5,3,0][Math.floor(i/16)],subs=5100+rand(94500),views=Math.round(subs*(.22+rand(110)/100))
+return {name:first[j]+' '+last[(Math.floor(i/16)+j)%10]+([1,3,6,9,11,14].includes(j)?'':'а'),portrait:i,topic:topics[t],net:'YouTube',city:['Москва','Санкт-Петербург','Казань','Москва','Екатеринбург','Сочи','Новосибирск'][rand(7)],aud:['Путешествия, кофе, книги','Одежда, мода, стиль','Гаджеты, фото, технологии','Рестораны, еда, рецепты','Спорт, бег, фитнес','Косметика, уход, красота'][t]+', '+['женщины 18–30','мужчины 20–35','18–45 лет','студенты 18–25'][rand(4)],subs,views,er:(15+rand(82))/10,quality:65+rand(35),price:Math.round((subs*.28+rand(15000)+3000)/500)*500,latest:Math.round(views*(.25+rand(1140)/100))}
+})
+const channelThemes=['Городские истории','Шкаф на неделю','Техника в деле','Кухня дома','Темп дня','Полка ухода']
+const latinName=s=>Array.from(s.toLowerCase(),c=>({'а':'a','б':'b','в':'v','г':'g','д':'d','е':'e','ё':'e','ж':'zh','з':'z','и':'i','й':'y','к':'k','л':'l','м':'m','н':'n','о':'o','п':'p','р':'r','с':'s','т':'t','у':'u','ф':'f','х':'kh','ц':'ts','ч':'ch','ш':'sh','щ':'sch','ъ':'','ы':'y','ь':'','э':'e','ю':'yu','я':'ya',' ':'_'})[c]??c).join('')
+demo.forEach(p=>{
+p.channel=channelThemes[topics.indexOf(p.topic)]+' · '+p.name
+p.handle='@'+latinName(p.name)
+})
+function catalogMatch(p,q){
+const norm=s=>s.toLowerCase().replaceAll('ё','е').replace(/[^a-zа-я0-9]+/g,' ').trim()
+const text=norm([p.name,p.city,p.channel,p.handle].join(' '))
+return norm(q).split(' ').every(token=>text.includes(token)||norm(p.handle).replaceAll(' ','').includes(token))
+}
+function catalogLabel(p){return p.channel&&p.handle?'<small class="catalogLabel">'+esc(p.channel.split(' · ')[0])+' · '+esc(p.handle)+'</small>':''}
+function clearCatalog(){onlyActive.checked=false;
+const [q,t,n,s]=filters.children
+q.value='';t.selectedIndex=n.selectedIndex=s.selectedIndex=0;slide(0);q.focus()
+}
+function photo(p,mini=false){
+let n=p.portrait==null&&!p.url?demo.findIndex(x=>x.name===p.name):Number(p.portrait),yes=(!p.url||p.portrait!=null)&&Number.isInteger(n)&&n>=0&&n<100
+return '<div class="portrait '+(mini?'avatar':'')+'" style="'+(yes?'background-image:url(/faces/'+n+'.webp);background-size:cover;background-position:'+50+'% '+50+'%':'background:linear-gradient(135deg,hsl('+Number(p.subs)%360+' 32% 58%),#1c523f)')+'">'+(yes?'':'<span class=monogram>'+esc(String(p.name).split(' ').map(s=>s[0]).join('').slice(0,2))+'</span>')+(mini?'':'<em>'+esc(p.net)+'</em><u>'+esc(p.topic)+'</u>')+'</div>'
+}
+function ytPortrait(p,large=false){
+let m=String(p.avatar||'').match(/^https:\/\/yt3\.(ggpht|googleusercontent)\.com\/((?:ytc\/)?[a-zA-Z0-9_=-]{8,500})$/)
+let image=m?'<img class=realPic data-channel="'+esc(p.id)+'" src="/yt-avatar/'+m[1][0]+'/'+m[2]+'" alt="" referrerpolicy=no-referrer data-direct="'+esc(p.avatar)+'" onerror="avatarBackup(this)">':''
+return '<span aria-hidden=true class="'+(large?'ytCover':'ytMini')+'"><span>'+esc(String(p.name||'YT').slice(0,1))+'</span>'+image+'</span>'
+}
+function avatarBackup(el){
+let next=el.dataset.direct
+if(!next){
+if(!el.dataset.retry&&/=s240-/.test(el.src)){el.dataset.retry='1';el.src=el.src.replace('=s240-','=s88-');return}
+badPhotos.add(el.dataset.channel)
+if(el.closest('#pics')&&!el.closest('#pics').dataset.pending){
+pics.dataset.pending='1'
+setTimeout(()=>{delete pics.dataset.pending
+pics.innerHTML=publicAuthors.filter(p=>!badPhotos.has(p.id)&&/^https:\/\/yt3\.(ggpht|googleusercontent)\.com\/(?:ytc\/)?[a-zA-Z0-9_=-]{8,500}$/.test(p.avatar)).slice(0,3).map((p,i)=>'<button class="pic '+['main','left','right'][i]+'" onclick="publicDetail('+p.i+')" aria-label="Аналитика · '+esc(p.name)+'">'+ytPortrait(p,true)+(i?'':'<span class=caption><b>'+esc(p.name)+'</b><small>'+ytNum(p.subs)+' подписчиков</small></span>')+'</button>').reverse().join('')
+},125)}
+el.remove();return}
+delete el.dataset.direct
+el.src=next
+}
+function intro(p){if(p.yt)return '<div class=actions>'+ytPortrait(p)+'<div><p>'+esc(p.name)+' · YouTube</p><small>'+ytNum(p.subs)+' подписчиков · '+ytNum(p.views)+' просмотров в среднем · ER '+(p.er==null?'—':ytNum(p.er)+'%')+'</small></div></div>';return '<div class=actions>'+photo(p,true)+'<div><b>'+esc(p.name)+'</b>'+catalogLabel(p)+'<small>'+esc(p.net)+' · '+esc(p.topic)+'</small>'+Number(p.subs).toLocaleString('ru')+' подписчиков</div></div>'}
+filters.innerHTML='<input type="search" aria-label="Поиск по имени, фамилии, названию канала, нику или коду страны" placeholder="Имя, фамилия, канал или @ник" autocomplete="off" oninput="slide(0)">'+[['Все тематики',...topics,'Образование','Бизнес и финансы','Развлечения','Путешествия','Авто','Игры','Кино','Психология','Дом и интерьер','Музыка','Семья','Творчество'],['Все размеры','До 10 тыс.','10–50 тыс.','50–100 тыс.','От 100 тыс.','От 500 тыс.','От 1 млн','Новые от 500 тыс.'],['Подборка Inflora','По подписчикам','По свежим просмотрам','По числу видео']].map(a=>'<select aria-label="'+a[0]+'" onchange="slide(0)">'+a.map(v=>'<option>'+v+'</option>').join('')+'</select>').join('')
+function jumpTo(index){offset=index;slide(0,true);document.getElementById('authors').scrollIntoView()}
+function slide(dir,stay=false){
+if(!catalogReady)return
+let [q,t,n,s]=filters.children,list=publicAuthors.filter(p=>(!onlyActive.checked||p.activeDates.length>=2)&&catalogMatch(p,q.value)&&(!t.selectedIndex||t.value===p.topic)&&[true,p.subs!=null&&p.subs<10000,p.subs>=10000&&p.subs<50000,p.subs>=50000&&p.subs<100000,p.subs>=100000,p.subs>=500000,p.subs>=1000000,p.featured&&p.subs>=500000][n.selectedIndex])
+let key=p=>[0,p.subs,p.recent,p.count][s.selectedIndex]
+list.sort((a,b)=>key(b)-key(a))
+let pages=Math.max(1,Math.ceil(list.length/4))
+offset=dir||stay?(offset+pages+dir)%pages:0
+pageJump.innerHTML=Array.from({length:pages},(_,i)=>'<option value="'+i+'" '+(i===offset?'selected':'')+'>Стр. '+(i+1)+' из '+pages+'</option>').join('')
+let from=offset*4
+document.querySelectorAll('#authors .circle,#authors #pageJump,#authors #pageJump + button').forEach(control=>control.disabled=pages<=1)
+if(!list.length){
+range.textContent='Найдено 0 из '+publicAuthors.length
+tiles.innerHTML='<div class="catalogEmpty"><b>Авторы не найдены</b><p>Попробуйте часть имени или названия канала, либо снимите фильтры.</p><button class=outline onclick="clearCatalog()">Сбросить поиск и фильтры</button></div>'
+return
+}
+range.textContent=list.length?(from+1)+'–'+Math.min(from+4,list.length)+' из '+list.length+' · YouTube':'Нет авторов'
+let k=x=>x==null?'—':new Intl.NumberFormat('ru',{notation:'compact',maximumFractionDigits:1}).format(x)
+tiles.innerHTML=list.slice(from,from+4).map(p=>'<div class=pickTile><button class=creator onclick="publicDetail('+p.i+')"><div class=portrait>'+ytPortrait(p,true)+'<em>'+(p.activeDates.length<2?'Редкие публикации':p.subs==null?'YouTube':p.subs>=1000000?'От 1 млн':p.subs>=100000?'Популярные':'Микроблогеры')+'</em><u>'+esc(p.topic)+'</u></div><div class=info><b>'+esc(p.name)+' ↗</b><small class=catalogLabel>'+esc(p.handle||'YouTube')+' · '+new Date(p.seen).toLocaleDateString('ru')+'</small><div class=numbers><div>'+k(p.subs)+'<small>Подписчики</small></div><div>'+k(p.recent)+'<small>Ср. просмотры · '+p.sample+'</small></div><div>'+(p.activeDates.length===(p.window||10)?p.activeDates.length+'+':p.activeDates.length)+'<small>За 30 дней</small></div></div></div></button><button class="quick '+(channels.some(c=>c.id===p.id)?'active':'')+'" onclick="pickQuick('+p.i+',this)">'+(channels.some(c=>c.id===p.id)?'✓ В брифе →':'+ В бриф')+'</button></div>').join('')
+}
+const badPhotos=new Set()
+let publicAuthors=[],catalogReady=false
+async function loadAuthors(attempt=0){
+if(!catalogReady){
+tiles.innerHTML='<div class=catalogEmpty role=status>Загружаем каналы YouTube…</div>'
+range.textContent=''
+}
+try{
+let d=await (await fetch('/api',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({action:'catalog',data:{expand:true}})})).json()
+if(d.pending&&attempt<100){
+setTimeout(()=>loadAuthors(attempt+1),d.authors?.length?1200:1500)
+if(!d.authors?.length){tiles.innerHTML='<div class=catalogEmpty role=status>Проверяем просмотры последних публикаций…</div>';return}
+if(catalogReady&&attempt%4!==0)return
+}
+if(!d.authors?.length)throw Error()
+let wasReady=catalogReady
+publicAuthors=d.authors.map((p,i)=>({...p,i,channel:p.name,city:p.country}))
+catalogReady=true
+pics.innerHTML=publicAuthors.filter(p=>!badPhotos.has(p.id)&&/^https:\/\/yt3\.(ggpht|googleusercontent)\.com\/(?:ytc\/)?[a-zA-Z0-9_=-]{8,500}$/.test(p.avatar)).slice(0,3).map((p,i)=>'<button class="pic '+['main','left','right'][i]+'" onclick="publicDetail('+p.i+')" aria-label="Аналитика · '+esc(p.name)+'">'+ytPortrait(p,true)+(i?'':'<span class=caption><b>'+esc(p.name)+'</b><small>'+ytNum(p.subs)+' подписчиков</small></span>')+'</button>').reverse().join('')
+for(let o of [...filters.children[1].options].slice(1)){
+if(!o.dataset.topic)o.dataset.topic=o.value
+o.value=o.dataset.topic
+o.textContent=o.value+' · '+publicAuthors.filter(p=>p.topic===o.value).length
+}
+catalogTitle.textContent='YOUTUBE · '+publicAuthors.length+' '+(publicAuthors.length%10===1&&publicAuthors.length%100!==11?'КАНАЛ':publicAuthors.length%10>=2&&publicAuthors.length%10<=4&&![12,13,14].includes(publicAuthors.length%100)?'КАНАЛА':'КАНАЛОВ')
+catalogDate.textContent='YouTube · От 100 тыс. подписчиков — '+publicAuthors.filter(p=>p.subs>=100000).length+', от 500 тыс. — '+publicAuthors.filter(p=>p.subs>=500000).length+', от миллиона — '+publicAuthors.filter(p=>p.subs>=1000000).length+'.'+(publicAuthors.some(p=>p.featured)?' Новых от 500 тыс. — '+publicAuthors.filter(p=>p.featured).length+'.':'')+(d.pending?' Проверяем ещё каналы…':'')
+slide(0,wasReady)
+}catch{if(catalogReady&&tiles.querySelector(".creator")){catalogDate.textContent='Показана последняя доступная подборка YouTube.';return};tiles.innerHTML='<div class=catalogEmpty role=status><p>Не удалось загрузить каналы YouTube. Можно добавить автора по ссылке в брифе.</p><button class=outline onclick="loadAuthors()">Повторить</button></div>'}
+}
+async function pickQuick(i,button){
+let p=publicAuthors[i]
+if(channels.some(c=>c.id===p.id))return start()
+if(ytload.disabled)return
+button.disabled=true;button.textContent='Загрузка…'
+quickMsg.textContent='Получаем данные канала…'
+let ok=await addChannel(p.id)
+quickMsg.textContent=ok?p.name+' · добавлен в бриф':ytout.textContent
+if(button.isConnected){button.disabled=false;button.textContent='+ В бриф'}
+if(!ok)alert(ytout.textContent)
+}
+function syncCard(card){
+let p=publicAuthors.find(x=>x.id===card.id)
+if(!p)return loadAuthors()
+Object.assign(p,card,{channel:card.name,city:card.country})
+slide(0,true)
+}
+async function publicDetail(i){
+let item=publicAuthors[i]
+show(item.name,'<p role=status>Загружаем аналитику YouTube…</p><div id=publicTarget></div>')
+let target=document.getElementById('publicTarget')
+try{
+let d=await (await fetch('/api',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({action:'youtube',data:{channel:item.id,contribute:true}})})).json()
+if(!target.isConnected||!dlg.open)return
+if(!d.channel||d.channel.id!==item.id)throw Error(d.error||'Канал недоступен')
+if(d.card){item={...item,...d.card};syncCard(d.card)}
+let p=ytStats(d.channel),exists=channels.some(x=>x.id===p.id)
+show(p.name,'<p>Публикаций за 30 дней · '+(item.activeDates.length===(item.window||10)?item.activeDates.length+'+':item.activeDates.length)+' · Последняя публикация '+(item.last||item.activeDates[0]?new Date(item.last||item.activeDates[0]).toLocaleDateString('ru'):'нет данных')+'</p><div class=actions><button id=pickPublic class=go>'+(exists?'Перейти к брифу':'Добавить в бриф →')+'</button>'+btn('К авторам','dlg.close()')+'</div><small id=pickStatus role=status></small>'+ytCard(p,currentCampaign()),true)
+document.getElementById('pickPublic').onclick=()=>{
+if(!channels.some(x=>x.id===p.id)){
+if(csv.files.length||channels.length>=15||ytload.disabled){document.getElementById('pickStatus').textContent='Сначала уберите CSV, дождитесь загрузки или освободите место в списке из 15 каналов.';return}
+if(!channels.length)netBeforeYT=brief.elements.net.value
+channels.unshift(p);drawYT()
+}
+dlg.close();ytout.textContent='Канал в брифе · '+p.name
+document.getElementById('build').scrollIntoView()
+}
+}catch(e){if(target.isConnected&&dlg.open)show(item.name,'<p>'+esc(e.message)+'</p>'+btn('Повторить','publicDetail('+i+')'))}
+}
+loadAuthors()
+function start(){dlg.close();document.getElementById('build').scrollIntoView()}
+function sample(){Object.entries({brand:'Run Club · спорт',product:'Беговые кроссовки',aud:'Спорт, бег, фитнес',city:'Москва',topic:'Спорт',views:15000,budget:30000,net:'YouTube',count:5}).forEach(([k,v])=>brief.elements[k].value=v);weightHint();if(channels.length){brief.elements.net.value='YouTube';refreshBrands()}}
+const channels=[]
+function ytForm(){dlg.close();location.hash='youtube';ytref.focus()}
+function ytNum(n){return n==null?'—':Number(n).toLocaleString('ru')}
+function ytStats(c){
+let valid=c.videos.filter(v=>v.views!=null),sum=valid.reduce((n,v)=>n+Number(v.views),0)
+let full=valid.filter(v=>v.likes!=null&&v.comments!=null),base=full.reduce((n,v)=>n+Number(v.views),0)
+let views=valid.length?Math.round(sum/valid.length):null
+let er=base?+(100*full.reduce((n,v)=>n+Number(v.likes)+Number(v.comments),0)/base).toFixed(2):null
+const cats={1:'Кино и анимация',2:'Авто',10:'Музыка',15:'Животные',17:'Спорт',19:'Путешествия',20:'Игры',22:'Люди и блоги',23:'Юмор',24:'Развлечения',25:'Новости и политика',26:'Стиль и советы',27:'Образование',28:'Наука и технологии',29:'Общество'}
+let labels=[...new Set(c.videos.map(v=>cats[v.category]).filter(Boolean))].slice(0,3)
+return {...c,asOf:Date.now(),yt:true,net:'YouTube',url:'https://www.youtube.com/channel/'+encodeURIComponent(c.id),views,er,full:full.length,price:null,quality:null,city:'Нет данных',topic:labels.join(' · ')||'Категория не указана',aud:'Нет данных'}
+}
+function ytInsights(p){
+const valid=p.videos.filter(v=>v.views!=null),xs=valid.map(v=>Number(v.views)),n=xs.length
+const sum=a=>a.reduce((s,x)=>s+x,0),mean=a=>a.length?sum(a)/a.length:null
+const median=a=>{let x=[...a].sort((a,b)=>a-b),i=x.length>>1;return x.length?(x.length%2?x[i]:(x[i-1]+x[i])/2):null}
+const mid=median(xs),avg=mean(xs),half=Math.floor(n/2),prev=mean(xs.slice(-half))
+const rate=k=>{let a=valid.filter(v=>v[k]!=null),d=sum(a.map(v=>+v.views));return d?100*sum(a.map(v=>+v[k]))/d:null}
+const delta=n>=6&&prev>0?100*(mean(xs.slice(0,half))/prev-1):null
+const dates=p.videos.map(v=>Date.parse(v.publishedAt||v.date)),recent=dates.filter(t=>t>=Date.now()-30*86400000).length
+const ratios=p.videos.map(v=>{if(v.views==null||n<3)return null;let base=(sum(xs)-Number(v.views))/(n-1);return base>0?Number(v.views)/base:null})
+const viral=n>=5&&mid>0?100*xs.filter(x=>x>=3*mid).length/n:null
+const stable=n>=5&&mid>0?100*xs.filter(x=>x>=mid*.5&&x<=mid*1.5).length/n:null
+const fmt=(v,end='')=>v==null?'—':v.toLocaleString('ru',{maximumFractionDigits:2})+end
+return {ratios,mid,avg,stable,viral,delta,metrics:[
+['Медиана просмотров',fmt(mid),'Середина ряда просмотров после сортировки.'],
+['Отрыв последнего',fmt(ratios[0],'×'),'Просмотры последнего ролика делим на среднее остальных. Нужно от 3 видео.'],
+['View Rate',fmt(p.subs>0&&n?avg*100/p.subs:null,'%'),'Средние просмотры / подписчики. Может превышать 100%. Это не уникальный охват.'],
+['Like Rate',fmt(rate('likes'),'%'),'Сумма лайков / просмотры видео с открытыми лайками.'],
+['Comment Rate',fmt(rate('comments'),'%'),'Сумма комментариев / просмотры видео с открытым счётчиком комментариев.'],
+['За 30 дней',dates.every(Number.isFinite)?(recent===30?'≥ ':'')+recent+' видео':'—','Публикации за последние 30 дней в выборке до 30 видео.'],
+['Стабильность',fmt(stable,'%'),'Доля роликов в пределах от 50 до 150% медианы. Нужно от 5 видео.'],
+['Динамика',delta==null?'—':(delta>0?'+':'')+fmt(delta,'%'),'Изменение среднего у новых '+half+' роликов относительно предыдущих '+half+' в более ранней половине выборки. При нечётном числе пропускаем центральный ролик. Нужно от 6 видео.'],
+['Вирусность',fmt(viral,'%'),'Доля роликов с просмотрами не менее трёх медиан. Нужно от 5 видео.']
+]}
+}
+function ytDashboard(p){
+const m=ytInsights(p),max=Math.max(1,...p.videos.map(v=>Number(v.views)||0))
+let bars=p.videos.map((v,i)=>({v,i})).reverse().map(({v,i})=>'<button type=button aria-label="'+esc(v.title)+'" style="--size:'+Math.max(2,100*v.views/max||0)+'%" onfocus="ytPoint(this,'+i+')" onmouseenter="ytPoint(this,'+i+')" onclick="ytPoint(this,'+i+')"></button>').join('')
+let notes=p.videos.map((v,i)=>'<small '+(i?'hidden':'')+'>'+esc(v.date)+' · '+esc(v.title)+' · '+ytNum(v.views)+' просмотров · '+(m.ratios[i]==null?'—':ytNum(+m.ratios[i].toFixed(2))+'× к среднему остальных')+'</small>').join('')
+return '<div class=insight><span class=kicker>РАСЧЁТЫ INFLORA · '+p.videos.length+' ВИДЕО</span><h3>Просмотры по публикациям</h3>'+(bars?'<div class=bars>'+bars+'</div><div class=points>'+notes+'</div>':'')+'<small>От старых к новым. Выберите столбец, чтобы увидеть ролик. Новые видео могли набрать меньше просмотров из-за даты выхода. Короткие и длинные видео учитываются вместе.</small><div class=metricCards>'+m.metrics.map(([title,value,hint])=>'<details><summary>'+title+'<strong>'+value+'</strong></summary><small>'+hint+'</small></details>').join('')+'</div><small>Нажмите на показатель, чтобы узнать формулу. Прочерк означает, что данных недостаточно.</small></div>'
+}
+function ytPoint(el,i){
+Array.from(el.parentNode.nextElementSibling.children).forEach((v,j)=>v.hidden=i!==j)
+}
+function discoveryCard(p){
+let facts=p.discovery
+if(!facts?.query)return ''
+let q=facts.query
+let filters=['«'+q.keywords+'»',ytNum(q.followersMin)+'–'+ytNum(q.followersMax)+' подписчиков',q.creatorLocations?.length?'Страна канала · '+q.creatorLocations[0]:'',q.creatorLanguage?'Язык · '+q.creatorLanguage:'',q.engagementRateMin!=null?'ER от '+q.engagementRateMin+'%':'',q.audienceLocations?.length?'Зрители · '+q.audienceLocations[0]+' от '+(q.audienceLocationMinShare||20)+'%':'',q.audienceAge?q.audienceAge+' лет от '+(q.audienceAgeMinShare||20)+'%':'',q.audienceGender?(q.audienceGender==='female'?'Женщины':'Мужчины')+' от '+(q.audienceGenderMinShare||50)+'%':''].filter(Boolean)
+return '<section class="ytThemes apFacts"><b>Поиск Apify · '+esc(facts.date)+'</b><small>Условия поиска</small><div class=ytPills>'+filters.map(x=>'<span>'+esc(x)+'</span>').join('')+'</div>'+
+(facts.metrics?.length?'<b>Показатели из базы Apify</b>'+facts.metrics.map(([k,v])=>'<div class=bmKey><span>'+esc(k)+'</span><b>'+esc(v)+'</b></div>').join(''):'')+
+(facts.shares?.length?'<b>Оценка аудитории по данным Apify</b>'+facts.shares.map(([k,v])=>'<div class=ytTopic><span>'+esc(k)+'</span><b>'+ytNum(v)+'%</b><div><i style="width:'+Math.max(0,Math.min(100,+v))+'%"></i></div></div>').join(''):'<small>Apify не передал доли аудитории. Пороги фильтров не показывают фактические доли.</small>')+
+'<small>Данные на дату поиска. Оценки Apify могут отличаться от статистики YouTube. На Brand Match влияет содержание публикаций.</small></section>'
+}
+function ytCard(p,campaign){
+let topicsText='<div class=actions><span class=tag>'+esc(p.topic)+'</span></div><details><summary>Описание канала</summary><p style="white-space:pre-wrap">'+esc(p.description||'Автор не добавил описание')+'</p></details>'
+
+return '<div class="ytHead">'+ytPortrait(p)+'<div><a target=_blank rel=noopener href="https://www.youtube.com/channel/'+encodeURIComponent(p.id)+'">'+esc(p.name)+' ↗</a><small>YouTube · '+ytNum(p.subs)+' подписчиков</small></div></div>'+discoveryCard(p)+(campaign?brandBlock(p,campaign):'<div class=brandPreview>'+brandBlock(p,currentCampaign())+'</div>')+topicsText+'<div class=ytGrid>'+[['Просмотры канала',ytNum(p.total)],['Среднее · Inflora',ytNum(p.views)],['ER · Inflora',p.er==null?'—':ytNum(p.er)+'%']].map(([k,v])=>'<div><small>'+k+'</small><b>'+v+'</b></div>').join('')+'</div>'+(p.analytics?ytDashboard(p):rawViews(p))+'<details><summary>'+(p.videos.length?'Последние видео · '+p.videos.length:'Нет доступных видео')+'</summary>'+p.videos.map(v=>'<p><a target=_blank rel=noopener href="https://www.youtube.com/watch?v='+encodeURIComponent(v.id)+'">'+esc(v.title)+' ↗</a><small>'+esc(v.date)+' · Просмотры '+ytNum(v.views)+' · Лайки '+ytNum(v.likes)+' · Комментарии '+ytNum(v.comments)+'</small></p>').join('')+'<small>Inflora рассчитывает среднее по доступным просмотрам. ER — сумма лайков и комментариев, делённая на сумму просмотров, в процентах. Видео со всеми показателями — '+p.full+'. Прочерк означает, что данных недостаточно.</small></details>'
+}
+
+
+
+
+
+
+function currentCampaign(){
+let data=Object.fromEntries(new FormData(brief))
+data.net='YouTube'
+return data
+}
+function brandBlock(p,b){
+let a=rank(p,b)
+if(!a.source)return '<div class=bm><b>Brand Match · нужны материалы автора</b><p>Добавьте канал в бриф и нажмите «Материалы автора». Для автоматической оценки по данным API требуется одобрение YouTube. Публичная статистика доступна ниже.</p><button type=button class=outline onclick="example42()">Пример расчёта →</button></div>'
+let known=a.criteria.filter(c=>c.value!=null).length
+return '<div class=bm><div class=row><b>Brand Match · Inflora</b><strong>'+(a.score==null?'—':a.score+'%')+'</strong></div><small>'+esc(a.source)+' · '+esc(weightProfile(b).name)+' · оценено '+known+' из 10 · вес '+a.coverage+'%</small><p>'+esc(a.why)+'</p>'+
+a.criteria.map(c=>'<div class=bmLine><div class=bmKey><b>'+esc(c.label)+'</b><span>'+(c.value==null?'—':Math.round(100*c.value)+'%')+' · вес '+c.weight+'%</span></div>'+(c.value==null?'':'<div class=bmBar><i style="width:'+Math.round(100*c.value)+'%"></i></div>')+'<small>'+(c.video?'<a target=_blank rel=noopener href="https://www.youtube.com/watch?v='+encodeURIComponent(c.video)+'">'+esc(c.proof)+' ↗</a>':esc(c.proof))+'</small></div>').join('')+
+'<details><summary>Темы и интересы по текстам</summary>'+[...a.content.topics,...a.content.interests].map(t=>'<small>'+esc(t.name)+' · '+t.count+' из '+a.content.size+' видео</small>').join('')+'<p>Это подсказки по содержанию, состав зрителей неизвестен.</p></details>'+a.signals.map(s=>'<p>'+esc(s)+'</p>').join('')+'<b>Идея интеграции</b><p>'+esc(a.idea)+'</p><small>Пропуски исключены из расчёта. Слова проверяются без учёта контекста. Цена и география требуют уточнения.</small></div>'
+}
+function refreshBrands(){
+weightHint()
+if(!channels.length)return
+let b=currentCampaign()
+ytlist.querySelectorAll('.brandPreview').forEach((node,i)=>{let a=rank(channels[i],b),s=a.score;node.textContent=s==null?(channels[i].mediaKit||channels[i].analytics?'Заполните бриф для Brand Match':'Brand Match · нужны материалы автора'):'Brand Match · '+s+'% · оценено '+a.criteria.filter(c=>c.value!=null).length+' из 10'})
+}
+function rawViews(p){
+let list=p.videos.filter(v=>v.views!=null)
+if(!list.length)return '<small>Нет доступных просмотров по роликам.</small>'
+let max=Math.max(1,...list.map(v=>Number(v.views)))
+return '<div class=insight><b>Просмотры по видео · YouTube</b><div class=bars>'+list.map((v,i)=>'<button type=button style="--size:'+Math.max(2,100*v.views/max)+'%" aria-label="'+esc(v.title)+'" onfocus="ytPoint(this,'+i+')" onmouseenter="ytPoint(this,'+i+')" onclick="ytPoint(this,'+i+')"></button>').reverse().join('')+'</div><div class=points>'+list.map((v,i)=>'<small '+(i?'hidden':'')+'>'+esc(v.date)+' · '+esc(v.title)+' · '+ytNum(v.views)+' просмотров</small>').join('')+'</div><small>От старых к новым. Выберите столбец, чтобы посмотреть данные ролика.</small></div>'
+}
+function drawYT(){
+ytlist.innerHTML=channels.map((p,i)=>'<div class=choice>'+ytPortrait(p)+'<div><b>'+esc(p.name)+'</b><small>'+ytNum(p.subs)+' подписчиков · '+ytNum(p.views)+' просмотров в среднем</small><small class=brandPreview></small></div><button type=button class=outline onclick="channelPreview('+i+')">Аналитика</button><button type=button class=link onclick="editKit('+i+')">'+(p.mediaKit?'✓ ':'')+'Материалы автора</button><button type=button class=link onclick="channels.splice('+i+',1);drawYT()">Убрать</button></div>').join('')+(channels.length?'<button type=button class=link onclick="storeYT(this)">Сохранить аналитику в кабинете ↗</button>':'')
+refreshBrands();slide(0,true);toBrief.textContent=channels.length?'В брифе · '+channels.length+' →':'К брифу →'
+quickMsg.textContent=channels.length?'Можно добавить ещё каналы.':'Выберите каналы для сравнения.'
+ytpool.hidden=!channels.length
+ytpool.textContent='Выбрано каналов · '+channels.length+' из 15'
+if(channels.length)brief.elements.net.value='YouTube'
+else {ytout.textContent='';if(brief.elements.net.value==='YouTube')brief.elements.net.value=netBeforeYT}
+
+importBox.hidden=!!channels.length
+}
+let netBeforeYT='YouTube'
+function example42(mode='Баланс'){
+let kit={at:Date.now(),bio:'Бег, спорт и марафоны',formats:['Обзор'],videos:[13000,17000,9000,12000,7000,8000].map((views,i)=>({title:'Бег и тренировки',date:new Date(Date.now()-(i+1)*6*86400000).toISOString(),views,likes:400,comments:18}))}
+let b={brand:'Run Club',product:'Кроссовки',topic:'Спорт',aud:'марафон',format:'Обзор',goal:mode,priority:mode,views:15000,targetER:5,avoid:'казино',competitors:'Другой бренд'}
+show('Пример · беговой канал','<p>Вымышленные данные шести роликов. Цель — 15 000 просмотров и ER 5%. Выберите приоритет, чтобы сравнить оценки.</p><div class=actions>'+['Баланс','Узнаваемость','Продажи','Переходы'].map(x=>btn(x,"example42('"+x+"')",x===mode?'go':'outline')).join('')+'</div>'+brandBlock({yt:true,mediaKit:kit},b).replace('Материалы автора','Учебный пример'),true)
+}
+function editKit(i){
+let p=channels[i],m=p.mediaKit||{}
+show('Материалы автора','<p>'+esc(p.name)+' · используйте описание и статистику, полученные от автора. Эти данные сохраняются только с вашим отчётом.</p><form class=stack id=kitForm><label>Описание тем и аудитории<textarea required maxlength=3000 rows=3 placeholder="Например, тренировки для начинающих бегунов">'+esc(m.bio)+'</textarea></label><div>Форматы, которые предлагает автор</div><div class=actions>'+['Видео','Shorts','Обзор','Прямой эфир'].map(x=>'<label><input type=checkbox value="'+x+'" style="width:auto" '+(m.formats?.includes(x)?'checked':'')+'> '+x+'</label>').join('')+'</div><label>Публикации · необязательно<textarea rows=5 maxlength=18000 placeholder="2026-12-10;12000;500;30;Обзор кроссовок">'+esc(m.raw)+'</textarea></label><small>До 30 строк. В каждой — дата ГГГГ-ММ-ДД, просмотры, лайки, комментарии и название через точку с запятой. Лайки и комментарии можно оставить пустыми.</small><p role=status></p><div class=actions><button class=go>Применить к брифу</button>'+(p.mediaKit?'<button type=button class=link id=removeKit>Убрать материалы</button>':'')+'</div></form>')
+let form=document.getElementById('kitForm')
+if(m.bio)form.querySelector('#removeKit').onclick=()=>{delete p.mediaKit;dlg.close();drawYT()}
+form.onsubmit=e=>{
+e.preventDefault()
+let [bio,raw]=[...form.querySelectorAll('textarea')].map(x=>x.value.trim())
+try{
+if(!bio)throw Error('Заполните описание.')
+let lines=raw?raw.split(/\r?\n/):[]
+if(lines.length>30)throw Error('Оставьте до 30 публикаций.')
+let videos=lines.map((line,j)=>{
+let [date,views,likes,comments,...rest]=line.split(';').map(x=>x.trim())
+if(!/^\d{4}-\d\d-\d\d$/.test(date)||!(Date.parse(date)<=Date.now())||new Date(date).toISOString().slice(0,10)!==date||!/^\d{1,12}$/.test(views)||![likes,comments].every(x=>/^\d{0,12}$/.test(x)))throw Error('Проверьте дату и числа в строке '+(j+1))
+return {date,views:+views,likes:likes?+likes:null,comments:comments?+comments:null,title:rest.join(';')}
+}).sort((a,b)=>b.date.localeCompare(a.date))
+p.mediaKit={at:Date.now(),bio,raw,videos,formats:[...form.querySelectorAll('input:checked')].map(x=>x.value)}
+dlg.close();drawYT()
+}catch(err){form.querySelector('[role=status]').textContent=err.message}
+}
+}
+function weightHint(){
+let b=currentCampaign(),profile=weightProfile(b)
+document.getElementById('weightInfo').innerHTML='<b>'+profile.name+'</b><div class=weightGrid>'+['Продукт','Тема','Интересы','ER','Просмотры','Стабильность','Регулярность','Динамика','Формат','Ограничения'].map((x,i)=>'<span>'+x+' <b>'+profile.weights[i]+'%</b></span>').join('')+'</div>'
+}
+function channelPreview(i){let p=channels[i];show(p.name,ytCard(p,currentCampaign()),true)}
+const discoveryFields=[...discoverPanel.querySelectorAll('[data-filter]')]
+function syncShares(){
+for(let [parent,child] of [['audienceLocations','audienceLocationMinShare'],['audienceAge','audienceAgeMinShare'],['audienceGender','audienceGenderMinShare']]){
+let field=k=>discoveryFields.find(el=>el.dataset.filter===k)
+field(child).disabled=!field(parent).value
+}
+}
+discoverPanel.addEventListener('change',syncShares)
+syncShares()
+discoverBtn.onclick=async()=>{
+syncShares()
+let filters={}
+for(let el of discoveryFields){
+if(el.disabled||!el.value.trim())continue
+filters[el.dataset.filter]=el.value.trim().replace(',','.')
+}
+if(csv.files.length||ytref.value.trim()){discMsg.textContent='Сначала уберите CSV или добавьте введённую ссылку.';return}
+if(channels.length>10){discMsg.textContent='Освободите место для пяти каналов.';return}
+const keywords=discTopic.value.trim()||(brief.elements.topic.value!=='Любая'?brief.elements.topic.value:brief.elements.product.value.trim())
+if(!keywords){discMsg.textContent='Укажите ключевые слова или выберите тематику брифа.';discTopic.focus();return}
+discTopic.value=keywords
+let followersMin=Number(discMin.value),followersMax=Number(discMax.value)
+discoverBtn.disabled=true
+let submit=brief.querySelector(':scope > button.go')
+submit.disabled=ytload.disabled=ytref.readOnly=true
+discMsg.textContent='Ищем каналы по запросу «'+keywords+'»…'
+try{
+let r=await fetch('/api',{method:'POST',headers:{Authorization:localStorage.sid||'','Content-Type':'application/json'},body:JSON.stringify({action:'discover',data:{keywords,followersMin,followersMax,filters}})})
+let d=await r.json()
+if(!d.refs?.length){discMsg.textContent=d.error||(d.expired?'Войдите снова.':'Каналы не найдены. Попробуйте убрать часть фильтров или расширить диапазон подписчиков.');return}
+let count=0,failed=0
+for(let [index,ref] of d.refs.entries()){
+discMsg.textContent='Проверяем канал '+ref+' через YouTube…'
+let v=await (await fetch('/api',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({action:'youtube',data:{channel:ref}})})).json()
+let c=v.channel
+if(!c){failed++;continue}
+if(c.subs==null||+c.subs<followersMin||+c.subs>followersMax)continue
+let duplicate=channels.findIndex(p=>p.id===c.id)
+if(duplicate>=0)channels.splice(duplicate,1)
+if(!channels.length)netBeforeYT=brief.elements.net.value
+channels.push(ytStats({...c,searchPhrase:keywords,discovery:d.facts?.[index]}));count++;drawYT()
+}
+discMsg.textContent='Добавлено каналов в бриф — '+count+' из '+d.refs.length+'. '+(failed?'Не удалось проверить — '+failed+'. ':'')+'Повторные каналы обновлены. Каналы вне диапазона пропущены.'
+}catch{discMsg.textContent='Запрос прервался. Проверьте добавленные каналы.'}
+finally{submit.disabled=ytload.disabled=ytref.readOnly=discoverBtn.disabled=false}
+}
+ytload.onclick=addChannel
+ytref.onkeydown=e=>{if(e.key==='Enter'){e.preventDefault();if(!ytload.disabled)addChannel()}}
+async function addChannel(direct){
+if(ytload.disabled)return false
+if(csv.files.length){ytout.textContent='Сначала уберите CSV из брифа.';return false}
+let ref=typeof direct==='string'?direct:ytref.value.trim()
+if(!ref){ytref.focus();ytout.textContent='Вставьте ссылку или @имя канала.';return false}
+ytload.disabled=true;ytref.readOnly=true;ytout.textContent='Получаем данные YouTube…'
+try{
+let d=await (await fetch('/api',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({action:'youtube',data:{channel:ref,contribute:true}})})).json()
+if(!d.channel){ytout.textContent=d.error||'Не удалось получить данные.';return}
+let p=ytStats(d.channel),idx=channels.findIndex(x=>x.id===p.id)
+if(idx>=0){p.mediaKit=channels[idx].mediaKit;p.discovery=channels[idx].discovery;p.searchPhrase=channels[idx].searchPhrase;channels.splice(idx,1)}
+else if(channels.length>=15){ytout.textContent='В списке уже 15 каналов. Уберите один, чтобы добавить другой.';return}
+if(!channels.length)netBeforeYT=brief.elements.net.value
+channels.unshift(p);drawYT();if(typeof direct!=='string')ytref.value=''
+ytout.textContent=(idx>=0?'Данные обновлены. ':'Канал добавлен в бриф. ')+({visible:'Канал доступен в общем каталоге.',failed:'Не удалось сохранить канал в каталог.'}[d.catalogStatus]||'Можно добавить ещё один канал.')
+if(d.card)syncCard(d.card)
+return true
+}catch{ytout.textContent='Ошибка подключения. Повторите запрос.'}finally{ytload.disabled=false;ytref.readOnly=false}}
+function show(title,body,wide=false){dlg.className=wide?'wide':'';dlg.innerHTML='<div class=row><h2>'+esc(title)+'</h2><button class=circle aria-label=Закрыть onclick="dlg.close()">×</button></div><div class=stack>'+body+'</div>';if(!dlg.open)dlg.showModal();dlg.scrollTop=0}
+dlg.onclick=e=>{if(e.target===dlg&&e.clientX<dlg.getBoundingClientRect().left)dlg.close()}
+const btn=(t,f,c='outline')=>'<button class="'+c+'" onclick="'+f+'">'+t+'</button>',input=(t,n,type='text',extra='required')=>'<label>'+t+'<input type="'+type+'" name="'+n+'" '+extra+'></label>',select=(t,n,values)=>'<label>'+t+'<select name="'+n+'">'+values.map(x=>'<option>'+x+'</option>').join('')+'</select></label>'
+async function api(action,args={}){try{let r=await fetch('/api',{method:'POST',headers:{'Content-Type':'application/json',Authorization:localStorage.sid||''},body:JSON.stringify({action,...args})});let d=await r.json();if(d.error){alert(d.error);return false}db=d;localStorage.sid=d.sid||'';account.textContent=d.user?'Кабинет':'Войти';updateAccess();if(d.expired){auth(false,'cab');return false}return true}catch{alert('Не удалось связаться с сервером. Повторите попытку.');return false}}
+async function recoverRequest(form,payload){
+let submit=form.querySelector('button'),msg=form.querySelector('[role=status]')
+submit.disabled=true;msg.textContent='Подождите…'
+try{
+let result=await (await fetch('/api',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(payload),cache:'no-store'})).json()
+if(!form.isConnected||!dlg.open)return
+if(result.error){msg.textContent=result.error;return}
+return result
+}catch{msg.textContent='Не удалось подключиться. Попробуйте ещё раз.'}
+finally{submit.disabled=false}
+}
+function forgot(){
+let email=document.getElementById('authForm')?.elements.email.value||''
+show('Восстановление пароля','<p>Укажите почту, с которой вы зарегистрировались. Ссылка действует 15 минут.</p><form id=forgotForm><label>Электронная почта<input type=email name=email autocomplete=email required maxlength=254></label><p role=status></p><button class=go>Получить ссылку</button></form>'+btn('Вернуться ко входу',"auth(false,'cab')",'link')+'<a href="mailto:inflora.match@gmail.com">Поддержка · inflora.match@gmail.com</a>')
+const f=document.getElementById('forgotForm')
+f.elements.email.value=email
+f.onsubmit=async e=>{
+e.preventDefault()
+let result=await recoverRequest(f,{action:'forgot',email:f.elements.email.value})
+if(result?.accepted)show('Проверьте почту','<p>Если для этого адреса есть активный аккаунт, вы получите письмо от Inflora. Проверьте также папку «Спам». Повторный запрос доступен через две минуты.</p>'+btn('Вернуться ко входу',"auth(false,'cab')",'go')+btn('Указать другую почту','forgot()','link'))
+}
+}
+function resetScreen(token){
+history.replaceState(null,'',location.pathname)
+show('Новый пароль','<form id=changeForm><label>Новый пароль<input type=password name=pass autocomplete=new-password required minlength=8 maxlength=128 placeholder="От 8 символов"></label><label>Повторите пароль<input type=password name=again autocomplete=new-password required minlength=8 maxlength=128></label><p role=status></p><button class=go>Сохранить пароль</button></form>'+btn('Запросить новую ссылку','forgot()','link'))
+const f=document.getElementById('changeForm')
+f.onsubmit=async e=>{
+e.preventDefault()
+if(f.elements.pass.value!==f.elements.again.value){f.querySelector('[role=status]').textContent='Пароли не совпадают.';return}
+let result=await recoverRequest(f,{action:'reset',data:token,password:f.elements.pass.value})
+if(!result?.changed)return
+localStorage.removeItem('sid');db={};account.textContent='Войти';updateAccess()
+show('Пароль обновлён','<p>Теперь войдите с новым паролем. Предыдущие сеансы завершены.</p>'+btn('Войти',"auth(false,'cab')",'go'))
+}
+dlg.addEventListener('close',()=>{f.reset();f.onsubmit=null},{once:true})
+}
+function auth(reg,next){show(reg?'Создать аккаунт':'Войти в Inflora','<form id=authForm>'+(reg?input('Компания','name')+input('Сфера деятельности','industry','text',''):'')+input('Электронная почта','email','email')+input('Пароль · от 8 символов','password','password','required minlength=8')+'<button class=go>'+(reg?'Зарегистрироваться':'Войти')+'</button></form>'+(reg?'':btn('Забыли пароль?','forgot()','link'))+btn(reg?'Уже есть аккаунт':'Создать аккаунт','auth('+!reg+',\''+next+'\')',''));authForm.onsubmit=async e=>{e.preventDefault();if(await api(reg?'register':'login',Object.fromEntries(new FormData(e.target))))window[next]()}}
+function ytArchive(items,uid){
+return items.flatMap(o=>o.uid==uid&&Array.isArray(o.data.results)?o.data.results.flatMap(p=>p?.yt&&Array.isArray(p.videos)?[{p,b:o.data,id:o.id}]:[]):[])
+}
+function ytShelf(list){
+let rows=ytArchive(list,db.user.id)
+let live=channels.length?'<div class=box><b>Текущий бриф · '+channels.length+' каналов</b><small>Можно сохранить отдельно, без запуска подбора.</small><div class=actions>'+btn('Посмотреть','previewYT()')+btn('Сохранить анализ','storeYT(this)','go')+'</div></div>':''
+return '<section class=ytShelf><div class=row><h3>Аналитика YouTube</h3>'+btn('+ Добавить канал','ytForm()')+'</div>'+live+(rows.length?'<small>Сохранённые данные на момент анализа · '+rows.length+'</small>'+rows.map(({p,b,id},i)=>{
+let a=rank(p,p.searchPhrase&&!b.brand&&!b.product&&!b.aud&&(!b.topic||b.topic==='Любая')?{...b,product:p.searchPhrase}:b),label=[b.brand,b.product,b.topic==='Любая'?'':b.topic].filter(Boolean).join(' · ')
+return '<details class="box ytBox" '+(i?'':'open')+'><summary>'+ytPortrait(p)+esc(p.name)+' · '+(a.score==null?'Brand Match —':Number(a.score)+'% Brand Match · '+a.criteria.filter(c=>c.value!=null).length+' из 10')+'<small>№ '+Number(id)+' · '+esc(label||p.searchPhrase||'Без темы')+' · '+ytNum(p.views)+' просмотров в среднем</small></summary><div data-ytslot='+i+'></div></details>'
+}).join(''):'<p>Добавьте канал по ссылке и сохраните анализ. Здесь появятся график просмотров, ER и совпадения с брифом.</p>')+'</section>'
+}
+function fillShelf(list){
+let rows=ytArchive(list,db.user.id)
+dlg.querySelectorAll('[data-ytslot]').forEach(el=>{
+let {p,b,id}=rows[+el.dataset.ytslot],box=el.parentElement
+function render(){
+if(!box.open||el.childElementCount)return
+el.innerHTML='<div class=actions>'+btn('Обновить и сохранить новую версию','renewChannel('+Number(el.dataset.ytslot)+',this)')+'</div>'+(p.videos.some(v=>v.description===undefined)?'<small>Этот анализ сохранён без описаний и тегов роликов. Обновите его, чтобы учесть их.</small>':'')+ytCard(p,b)+'<details><summary>Параметры брифа</summary><p>'+[b.brand,b.product,b.topic,b.aud,b.goal,b.format,b.city,b.notes].filter(Boolean).map(esc).join(' · ')+'</p></details>'+btn('Открыть подборку № '+Number(id),'openOrder('+Number(id)+')')
+}
+box.addEventListener('toggle',render);render()
+})
+}
+async function renewChannel(i,button){
+let row=ytArchive(db.items,db.user.id)[i]
+if(!row)return
+let {p,b}=row,uid=db.user.id
+button.disabled=true;button.textContent='Получаем видео…'
+try{
+let res=await fetch('/api',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({action:'youtube',data:{channel:p.id}})})
+let d=await res.json()
+if(!d.channel||d.channel.id!==p.id)return alert(d.error||'Не удалось обновить канал.')
+if(db.user?.id!==uid||!button.isConnected)return
+let fresh=ytStats({...d.channel,mediaKit:p.mediaKit,searchPhrase:p.searchPhrase,discovery:p.discovery})
+let data={...b,results:[rank(fresh,b)],count:1,fav:[],ytSnapshot:true,source:'YouTube · обновлено '+new Date().toLocaleDateString('ru')}
+if(await api('new',{data}))cab()
+}catch{alert('Не удалось обновить данные. Сохранённый анализ остался в кабинете.')}
+finally{button.disabled=false;button.textContent='Обновить и сохранить новую версию'}
+}
+function previewYT(){
+let b=currentCampaign()
+show('Аналитика YouTube', '<div class=actions>'+btn('Назад','cab()')+btn('Сохранить анализ','storeYT(this)','go')+'</div>'+channels.map(p=>'<div class="box ytBox">'+ytCard(p,b)+'</div>').join(''),true)
+}
+async function storeYT(button){
+if(!db.user)return auth(false,'storeYT')
+if(!channels.length)return cab()
+if(button)button.disabled=true
+let b=currentCampaign()
+b.results=channels.map(p=>rank(p,b));b.source='YouTube · реальные каналы';b.fav=[];b.count=b.results.length
+let key=JSON.stringify(b)
+let existing=db.items.find(x=>x.uid==db.user.id&&x.data.ytSnapshot&&JSON.stringify({...x.data,ytSnapshot:undefined,fav:[]})===key)
+if(!existing&&!await api('new',{data:{...b,ytSnapshot:true}})){if(button)button.disabled=false;return}
+cab()
+dlg.querySelector('.ytShelf h3').insertAdjacentHTML('afterend','<small role=status>✓ Анализ сохранён</small>')
+}
+function cab(admin=false){if(!db.user)return auth(false,'cab');adminMode=admin&&db.admin;let list=db.items.filter(x=>adminMode||x.uid==db.user.id);if(!adminMode)list=list.filter(o=>o.data.ticket||o.data.results?.every(p=>p.yt||p.net==='YouTube'&&p.url))
+show(adminMode?'Администрирование':'Личный кабинет','<p>'+esc(db.user.name)+' · '+esc(db.user.email)+'</p><div class=actions>'+btn('Новый подбор','start()','go')+(db.discovery?btn('Поиск Apify','goDiscovery()'):'')+btn('Поддержка','support()')+(db.admin?btn(adminMode?'Кабинет':'Админ-панель','cab('+!adminMode+')'):'')+btn('Выйти',"api('logout').then(ok=>{if(ok){channels.length=0;brief.reset();drawYT();dlg.close()}})",'')+'</div>'+(adminMode?btn('Отзывы пользователей ('+db.feedback.filter(x=>!x.closed).length+')','inbox()','go')+'<details><summary>Пользователи</summary>'+db.users.map(u=>'<p>#'+u.id+' '+esc(u.name)+' '+esc(u.email)+' '+(u.id==1?'Администратор':btn(u.blocked?'Разблокировать':'Заблокировать',"change('block',"+u.id+")"))+'</p>').join('')+'</details>':ytShelf(list))+'<h3>'+(adminMode?'Заказы и обращения':'Подборки и обращения')+'</h3>'+(list.filter(o=>adminMode||!o.data.ytSnapshot).map(o=>'<div class=box><small>№ '+o.id+' · '+esc(o.status)+(adminMode?' · Клиент #'+o.uid:'')+'</small><b>'+esc(o.data.ticket||o.data.product||o.data.results?.[0]?.name)+'</b><div class=actions>'+(o.data.ticket?'<p>'+esc(o.data.reply)+'</p>'+(adminMode?btn('Ответить','reply('+o.id+')'):''):btn('Открыть','openOrder('+o.id+')')+(adminMode?['На проверке','Готово','Возврат'].map(s=>btn(s,"change('status',"+o.id+",'"+s+"')")).join(''):''))+'</div></div>').join('')||'<p>Здесь появятся ваши подборки.</p>'),!adminMode);if(!adminMode)fillShelf(list)}
+async function change(action,id,data){if(await api(action,{id,data}))cab(true)}
+async function reply(id){let reply=prompt('Ответ клиенту');if(reply&&await api('update',{id,data:{...db.items.find(o=>o.id==id).data,reply}}))change('status',id,'Отвечено')}
+function feedback(){
+show('Что можно улучшить?','<p>Расскажите, что понравилось или помешало найти подходящего автора.</p><form id=feedbackForm>'+input('Имя · необязательно','person','text','maxlength=80')+input('Электронная почта для ответа','email','email','required maxlength=254')+select('Категория','category',['Предложение','Ошибка','Пожелание','Другое'])+'<fieldset class=starsForm><legend>Оцените Inflora</legend><div>'+[1,2,3,4,5].map(i=>'<label><input required type=radio name=stars value='+i+' aria-label="'+i+' из 5"><span>★</span></label>').join('')+'<output id=starText></output></div></fieldset><label>Ваше сообщение<textarea name=body required maxlength=2000 rows=4 placeholder="Например, хотелось бы сравнивать авторов по стоимости просмотра"></textarea></label><input name=website hidden tabindex=-1 autocomplete=off><small>Отзыв сохранится у команды Inflora. Для отправки письма на inflora.match@gmail.com данные формы передаются через FormSubmit. Не указывайте пароли или платёжные данные.</small><p role=alert id=fbError></p><button class=go>Отправить отзыв ↗</button></form>')
+let f=feedbackForm,ref=crypto.randomUUID()
+f.elements.email.value=db.user?.email||''
+f.onchange=()=>{let n=Number(f.elements.stars.value);f.querySelectorAll('input[type=radio]').forEach(x=>x.nextElementSibling.classList.toggle('on',+x.value<=n));starText.textContent=n?n+' из 5':''}
+f.onsubmit=async e=>{
+e.preventDefault()
+let data=Object.fromEntries(new FormData(f)),send=f.querySelector('button'),error=f.querySelector('[role=alert]')
+for(let k of ['person','body','email'])data[k]=data[k].trim()
+if(!data.body){error.textContent='Добавьте текст сообщения.';return}
+data.stars=Number(data.stars);data.ref=ref;send.disabled=true;send.textContent='Отправляем…';error.textContent=''
+try{
+let r=await fetch('/api',{method:'POST',headers:{'Content-Type':'application/json',Authorization:localStorage.sid||''},body:JSON.stringify({action:'feedback',data})})
+let d=await r.json()
+if(!f.isConnected||!dlg.open)return
+if(d.number){show('Спасибо за отзыв!','<div class=box>Обращение № '+Number(d.number)+' сохранено. Команда Inflora сможет ответить на указанную почту.</div>'+btn('Готово','dlg.close()','go'));return}
+error.textContent=d.error||'Проверьте поля и попробуйте ещё раз.'
+}catch{error.textContent='Не удалось подтвердить отправку. Попробуйте ещё раз или напишите на inflora.match@gmail.com.'}
+finally{send.disabled=false;send.textContent='Отправить отзыв ↗'}
+}
+}
+async function inbox(action='me',id){
+if(!await api(action,{id})||!db.admin)return
+let reviews=db.feedback||[]
+show('Отзывы пользователей',btn('В админ-панель','cab(true)')+'<p>Почта команды · inflora.match@gmail.com</p>'+(reviews.length?reviews.map(x=>'<div class=box><small>№ '+x.id+' · '+new Date(x.created).toLocaleString('ru')+' · '+(x.closed?'Обработано':'Новое')+'</small><b>'+esc(x.category)+' · '+Number(x.stars)+' из 5</b><p style="white-space:pre-wrap;margin:12px 0">'+esc(x.body)+'</p>'+esc(x.person)+' · '+esc(x.email)+'<small>Письмо · '+esc(x.delivery)+'</small><div class=actions><a class=outline href="mailto:'+encodeURIComponent(x.email)+'?subject=Inflora%20'+x.id+'">Ответить по почте</a>'+btn(x.closed?'Открыть':'Обработано',"inbox('closeFeedback',"+x.id+")")+(x.delivery==='Передано в FormSubmit'?'':btn('Отправить ещё раз',"inbox('retryFeedback',"+x.id+")"))+'</div></div>').join(''):'<p>Здесь появятся отзывы из формы на сайте.</p>'))
+}
+function warnings(p,b){
+let messages=[],num=v=>Number(v).toLocaleString('ru'),pct=v=>Number(v.toFixed(1)).toLocaleString('ru')+'%'
+let misses=String(p.risk||'').split(', ')
+if(+p.views<+b.views)messages.push(['Просмотры ниже цели','В среднем у автора '+num(p.views)+' просмотров при цели '+num(b.views)+'. Это на '+num(b.views-p.views)+' ('+pct(100*(b.views-p.views)/b.views)+') меньше. Запросите статистику последних рекламных публикаций того же формата.'])
+if(+p.price>+b.budget)messages.push(['Цена выше бюджета','Интеграция стоит '+money(p.price)+', ваш лимит — '+money(b.budget)+'. Разница — '+money(p.price-b.budget)+'. Уточните, есть ли более доступный формат.'])
+if(misses.includes('Регион'))messages.push(['Регион отличается','В брифе — «'+b.city+'», в профиле — «'+p.city+'». Спросите, какая доля зрителей живёт в нужном регионе.'])
+if(misses.includes('Площадка'))messages.push(['Другая площадка','Вы выбрали '+b.net+', а статистика собрана для '+p.net+'. Запросите данные автора именно для '+b.net+'.'])
+if(misses.includes('Тематика'))messages.push(['Другая тематика','Вы указали «'+b.topic+'», автор публикует материалы по теме «'+p.topic+'». Посмотрите примеры интеграций с похожими продуктами.'])
+if(misses.includes('Интересы аудитории'))messages.push(['Интересы требуют уточнения','Ваш запрос — «'+b.aud+'». Аудитория автора — «'+p.aud+'». Общих ключевых слов не нашлось. Уточните у автора интересы и состав подписчиков.'])
+if(misses.includes('Ключевые слова бренда'))messages.push(['Связь с продуктом неочевидна','В теме и описании аудитории нет совпадений с ключевыми словами бренда и продукта «'+b.product+'». Попросите примеры похожих размещений.'])
+return messages
+}
+function explainRisks(p,b){
+let notes=warnings(p,b)
+return notes.length?'<h3>На что обратить внимание</h3>'+notes.map(([h,t])=>'<div class=notice><b>'+esc(h)+'</b><p>'+esc(t)+'</p></div>').join(''):'<div class=box>По основным критериям расхождений нет.</div>'
+}
+function support(){if(!db.user)return auth(true,'support');show('Поддержка','<form id=ticketForm><textarea placeholder="Ваш вопрос" required rows=5></textarea><button class=go>Отправить администратору</button></form>');ticketForm.onsubmit=async e=>{e.preventDefault();if(await api('new',{data:{ticket:e.target[0].value}}))cab()}}
+const schema='name;net;topic;city;aud;subs;views;er;quality;price;url'
+holder.innerHTML='<form id=brief><input type=hidden name=net value=YouTube><div class=stage><span class=kicker>02 · BRAND MATCH</span><h3>Что продвигаете?</h3><p>Выберите цель и приоритет. Чтобы получить Brand Match, добавьте материалы автора в карточке выше.</p><button type=button class=link onclick="sample()">Заполнить пример брифа ↗</button></div>'+input('Бренд и ключевые слова','brand','text','required placeholder="Run Club, бег"')+input('Продукт или услуга','product','text','required placeholder="Кроссовки для бега"')+input('Интересы аудитории','aud','text','required placeholder="Спорт, марафоны"')+select('Тематика','topic',['Любая',...topics,'Образование','Бизнес и финансы','Развлечения','Путешествия','Авто','Игры','Кино','Психология','Дом и интерьер','Музыка','Семья','Творчество'])+select('Цель','goal',['Узнаваемость','Продажи','Переходы'])+select('Максимум авторов в отчёте','count',[5,10,15])+select('Приоритет Brand Match','priority',['По цели','Баланс','Узнаваемость','Продажи','Переходы'])+select('Формат','format',['Любой','Видео','Shorts','Обзор','Прямой эфир'])+input('Целевой ER, %','targetER','number','min="0.01" step="0.01" value="5"')+'<div class=weights><div id=weightInfo></div><small>Расчёт по материалам автора. Для автоматической оценки по API требуется одобрение YouTube. В режиме «По цели» веса меняются вместе с целью кампании. Для CSV действует отдельная формула.</small><button type=button class=link onclick="example42()">Посмотреть пример расчёта ↗</button></div>'+input('Нежелательные темы','avoid','text','maxlength=350 placeholder="Казино, ставки"')+input('Конкуренты','competitors','text','maxlength=350 placeholder="Названия через запятую"')+input('Цель по просмотрам','views','number','min=1')+'<details id=options><summary>Условия кампании · по желанию</summary><p>Для YouTube эти поля сохраняются как заметки. Цена и география зрителей в открытой статистике недоступны.</p><div class=extra>'+input('География','city','text','placeholder="Москва или Россия"')+input('Бюджет на интеграцию, ₽','budget','number','min=1')+input('Пожелания','notes','text','')+'</div></details>'+`<details id="importBox"><summary>Загрузить авторов из CSV <span id="fileFlag"></span></summary>
+<div class="csvPanel">
+<p>Альтернатива ссылкам для тех, у кого есть собственные данные YouTube. Укажите географию, бюджет и цель по просмотрам в условиях кампании. Рейтинг CSV рассчитывается отдельно по пяти критериям.</p>
+<div class="csvTools">
+<a class="prepLink" href="/prepare" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="3"/><path d="M3 10h18M10 10v10M3 15h18"/></svg>Подготовить CSV по публикациям ↗</a>
+<a id="sheetLink" download="Inflora-template.csv"><svg viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg>Скачать шаблон</a>
+</div>
+<ol class="csvSteps">
+<li><strong>Заполните таблицу</strong><p>Замените пример своими данными. Один автор — одна строка. Можно добавить от 1 до 500 авторов.</p></li>
+<li><strong>Укажите проценты числами</strong><p>Для вовлечённости (ER) 6,5% введите 6,5. Если по данным аудита доля реальных подписчиков составляет 90%, введите 90.</p></li>
+<li><strong>Сохраните в CSV</strong><p>Выберите кодировку UTF-8 и разделитель «точка с запятой». Оставьте заголовки и порядок столбцов как в шаблоне.</p></li>
+</ol>
+<details class="columns"><summary>Что указывать в каждом столбце?</summary><dl id="keyList"></dl></details>
+<div class="picker"><label><input type="file" id="csv" accept=".csv,text/csv"><span id="fileButton"><svg viewBox="0 0 24 24"><path d="M12 16V3M7 8l5-5 5 5M3 15v4q0 2 2 2h14q2 0 2-2v-4"/></svg><span id="chooseLabel">Выбрать файл</span></span></label><span id="fileState" role="status">Прикрепите готовую таблицу CSV</span><button type="button" id="clearCsv" hidden>Убрать</button></div>
+</div></details>
+`+'<button class=go>Подобрать бесплатно →</button></form>'
+for(let el of discoverPanel.querySelectorAll('input,select'))el.setAttribute('form','searchOnly');brief.prepend(document.getElementById('youtube'))
+document.getElementById('youtube').after(importBox)
+weightHint()
+const advancedSearch=document.getElementById('advanced')
+const campaignOptions=document.getElementById('options')
+brief.addEventListener('invalid',e=>{if(campaignOptions.contains(e.target))campaignOptions.open=true},true)
+if(location.hash==='#youtube')requestAnimationFrame(()=>document.getElementById('youtube').scrollIntoView())
+const exampleCsv='Анна Миронова;YouTube;Спорт;Москва;Бег и фитнес;25000;12000;6,5;90;15000;https://www.youtube.com/@replace_me'
+sheetLink.href=URL.createObjectURL(new Blob(['\ufeff'+schema+'\r\n'+exampleCsv+'\r\n'],{type:'text/csv;charset=utf-8'}))
+const fieldNames=['Имя автора','Только YouTube','Тематика','Город или регион аудитории','Описание аудитории и её интересов','Количество подписчиков','Средние просмотры','Вовлечённость в процентах','Доля реальных подписчиков, % (от 0 до 100)','Цена одной интеграции в рублях','Ссылка на YouTube с https://']
+keyList.innerHTML=schema.split(';').map((k,i)=>'<dt>'+k+'</dt><dd>'+fieldNames[i]+'</dd>').join('')
+function parseCsv(text){
+let lines=text.trim().split(/\r?\n/)
+if(lines.shift().trim()!==schema)throw Error('Проверьте первую строку. Скопируйте заголовки из шаблона и выберите разделитель «точка с запятой».')
+if(!lines.length||lines.length>500)throw Error('Добавьте от 1 до 500 авторов без учёта заголовка.')
+return lines.map((l,n)=>{
+let v=l.split(';'),p={},row='Строка '+(n+2)+'. '
+if(v.length!==11)throw Error(row+'Нужно ровно 11 столбцов, как в шаблоне.')
+schema.split(';').forEach((k,i)=>{
+let s=v[i].trim(),msg=row+'Проверьте поле «'+fieldNames[i]+'».'
+if(!s)throw Error(msg)
+if(i>=5&&i<=9){
+if(!/^\d+([.,]\d+)?$/.test(s)||!Number.isFinite(Number(s.replace(',','.'))))throw Error(msg+' Введите число без пробелов и знаков % или ₽.')
+s=Number(s.replace(',','.'))
+if((i===8&&s>100)||(i===9&&s===0))throw Error(msg)
+}
+if(i===10&&!/^https:\/\/[^\s/]+/i.test(s))throw Error(msg)
+if(i===1&&s!=='YouTube')throw Error(row+'Эта площадка больше не поддерживается. Укажите YouTube.')
+if(i===10&&!/^https:\/\/(?:(?:(?:www|m|music)\.)?youtube\.com|youtu\.be)\/[^\s]+$/i.test(s))throw Error(row+'Укажите ссылку YouTube с https://')
+p[k]=s
+})
+return p
+})
+}
+async function inspectCsv(){
+let f=csv.files[0]
+clearCsv.hidden=!f
+chooseLabel.textContent=f?'Заменить файл':'Выбрать файл'
+fileState.className=''
+fileFlag.textContent=''
+fileState.textContent=f?'Проверяем таблицу…':'Прикрепите готовую таблицу CSV'
+if(!f)return null
+try{
+if(!/\.csv$/i.test(f.name))throw Error('Выберите таблицу с расширением .csv.')
+let rows=parseCsv(await f.text())
+if(f!==csv.files[0])return null
+fileState.textContent=f.name+' · Авторов в таблице: '+rows.length
+fileFlag.textContent='✓ Файл готов'
+return rows
+}catch(error){
+if(f!==csv.files[0])return null
+fileState.className='invalid'
+fileState.textContent=error.message
+fileFlag.textContent='Проверьте файл'
+importBox.open=true
+return null
+}
+}
+csv.onchange=inspectCsv
+clearCsv.onclick=()=>{csv.value='';inspectCsv();csv.focus()}
+
+let brandTimer
+brief.addEventListener('reset',()=>queueMicrotask(syncShares))
+brief.addEventListener('input',e=>{if(e.target.name){clearTimeout(brandTimer);brandTimer=setTimeout(refreshBrands,160)}})
+brief.addEventListener('change',e=>{if(e.target.name)refreshBrands()})
+brief.onsubmit=async e=>{e.preventDefault();if(!db.user&&localStorage.infloraUsed)return limitDialog();if(ytload.disabled){ytout.scrollIntoView({block:'center'});return}
+if(ytref.value.trim()&&!await addChannel()){ytref.focus();return}
+let b=Object.fromEntries(new FormData(e.target)),pool
+if(!channels.length&&!csv.files.length){ytout.textContent='Сначала выберите канал в каталоге или вставьте ссылку. Подбор не использован.';ytref.focus();ytref.scrollIntoView({block:'center'});return}
+if(csv.files.length&&(!b.city.trim()||!b.views||!b.budget)){campaignOptions.open=true;alert('Для CSV заполните географию, бюджет и цель по просмотрам.');campaignOptions.scrollIntoView({block:'center'});return}
+if(channels.length){
+if(csv.files.length)return alert('Выберите один источник. Уберите файл CSV или каналы YouTube.')
+
+pool=channels;b.net='YouTube'
+}
+if(csv.files.length){pool=await inspectCsv();if(!pool){importBox.open=true;fileState.scrollIntoView({block:'center'});return}}
+if(db.user)b.results=pool.map(p=>rank(p,b)).sort((a,b)=>(b.score??-1)-(a.score??-1)).slice(0,+b.count);b.fav=[];b.source=pool===channels?'YouTube · реальные каналы':'YouTube · ваш CSV';adminMode=false
+if(!db.user){
+let el=brief.querySelector(':scope > button.go');el.disabled=true
+try{await trial(b,pool)}catch{alert('Проверьте подключение и доступ браузера к хранилищу. Повторите отправку того же брифа.')}finally{el.disabled=false}
+return}
+let submit=brief.querySelector(':scope > button.go');submit.disabled=true
+if(await api('new',{data:b}))openOrder(db.items.find(x=>x.uid==db.user.id).id)
+submit.disabled=false}
+async function keep(){if(await api('new',{data:cur.data}))openOrder(db.items.find(x=>x.uid==db.user.id).id)}
+// Adapted from ReUI Rating (https://reui.io/r/rating.json), read-only, vanilla DOM.
+function rating(score){
+let displayRating=Number(score)/20,stars=[]
+for(let i=1;i<=5;i++){
+const filled=displayRating>=i,partiallyFilled=displayRating>i-1&&displayRating<i
+const pct=partiallyFilled?(displayRating-(i-1))*100:filled?100:0
+stars.push('<span style="background:linear-gradient(90deg,#32875b '+pct+'%,#dae6db '+pct+'%);background-clip:text;color:transparent">★</span>')
+}
+return '<span aria-hidden="true" style="font-size:21px">'+stars.join('')+'</span>'
+}
+function breakdown(p,i){
+let b=cur.data
+let labels=['Аудитория и регион','Контент и площадка','Соответствие бренду','Вовлечённость','Бюджет']
+let analysis=p.analysis?'<h3>Claude · '+esc(p.analysis.source)+'</h3><p style="white-space:pre-wrap">'+esc(p.analysis.review)+'</p>':''
+return (p.parts?'<details class=points><summary>Как сложился Match Score</summary><div class=box>'+labels.map((l,j)=>'<div style="display:flex;justify-content:space-between;align-items:center">'+l+' '+Number(p.parts[j])+'% '+rating(p.parts[j])+'</div>').join('')+'<small>Ориентировочная оценка по брифу и метрикам. Соответствие бренду определяется по ключевым словам. Анализ Claude выводится отдельно.</small></div></details>':'')+'<h3>Идея интеграции</h3><p>'+esc(p.idea)+'</p>'+analysis+(db.admin&&p.url&&cur.id!=='Демо'?btn('Анализ контента · Claude','reviewForm('+i+')'):'')
+}
+function reviewForm(i){
+let p=cur.data.results[i],b=cur.data
+let prompt='Оцени соответствие автора бренду. Расскажи, какие публикации подходят, что проверить по конкурентам и рекламной нагрузке. Предложи одну концепцию интеграции. Не придумывай отсутствующие данные. Бриф: '+[b.brand,b.product,b.aud,b.goal,b.format,b.notes,p.name,p.url].join(' · ')
+show('Анализ контента','<p>Firecrawl '+(db.fire?'· ключ задан':'· нет ключа')+' / Claude '+(db.claude?'· ключ задан':'· нет ключа')+'</p><p>Если поле пустое, Firecrawl получит ссылку на профиль. Текст и данные брифа будут отправлены в Claude. Возможны расходы по тарифам API.</p><textarea id=material rows=5 maxlength=8000 placeholder="Вставьте открытые описания публикаций, если страница недоступна"></textarea>'+(db.claude?btn('Отправить на анализ','runReview('+i+',this)','go'):'<small>Автоматический анализ выключен. Для ручной проверки скопируйте запрос и добавьте к нему текст публикаций.</small>')+'<textarea id=manual readonly rows=5>'+esc(prompt)+'</textarea>'+btn('Скопировать запрос','copyPrompt(this)')+btn('Назад','detail('+i+')'))
+}
+async function copyPrompt(el){try{await navigator.clipboard.writeText(manual.value);el.textContent='Скопировано'}catch{manual.select()}}
+async function runReview(i,el){el.disabled=true;el.textContent='Анализируем…';let id=cur.id;if(await api('review',{id,data:{index:i,content:material.value}})){cur=db.items.find(o=>o.id===id);if(el.isConnected)detail(i)}else{el.disabled=false;el.textContent='Повторить'}}
+function rank(p,b){
+if(!p.yt)return baseRank(p,b)
+let kit=p.mediaKit,auto=p.analytics===true
+let source=kit?'Материалы автора':auto?'YouTube · расчёт Inflora':''
+let blank={...p,score:null,criteria:[],coverage:0,source,why:'Для оценки добавьте материалы автора в брифе.',reach:'',idea:'',risk:'',signals:[],rivals:[],content:{topics:[],interests:[],size:0}}
+if(!source)return blank
+let videos=(kit?kit.videos:p.videos).slice(0,30)
+let data=kit?{yt:true,name:'',topic:'',description:kit.bio,videos}:p
+let text=baseRank(data,{...b,views:''})
+let profile=weightProfile(b)
+let weights=profile.weights
+let criteria=[]
+let fmt=x=>x==null?'—':Number(x.toFixed(2)).toLocaleString('ru')
+function add(label,value,proof,extra={}){
+criteria.push({...extra,label,weight:weights[criteria.length],value:value==null?null:Math.max(0,Math.min(1,value)),proof})
+}
+for(let label of ['Бренд и продукт','Тематика','Интересы']){
+let c=text.criteria.find(x=>x.label===label)
+add(label,c?.value??null,c?c.proof||'Совпадений в текстах нет':'Нет условия или текста для сравнения',c)
+}
+let valid=videos.filter(v=>v.views!=null&&Number.isFinite(+v.views))
+let xs=valid.map(v=>+v.views),n=xs.length
+const sum=a=>a.reduce((s,x)=>s+x,0),avg=a=>a.length?sum(a)/a.length:null
+let full=valid.filter(v=>v.likes!=null&&v.comments!=null),base=sum(full.map(v=>+v.views))
+let er=base?100*sum(full.map(v=>+v.likes + +v.comments))/base:null
+let target=+b.targetER>0?+b.targetER:5
+add('Вовлечённость',er==null?null:er/target,er==null?'Нет просмотров или открытых реакций':fmt(er)+'% при цели '+fmt(target)+'% · видео с полными данными: '+full.length)
+let mean=avg(xs)
+let reach=mean==null?'Нет просмотров':fmt(mean)+' в среднем'+(+b.views>0?' при цели '+fmt(+b.views)+' · '+fmt(Math.abs(mean-b.views))+(mean>b.views?' выше':mean<b.views?' ниже':' отклонение'):' · цель не задана')
+add('Просмотры',mean!=null&&+b.views>0?mean/b.views:null,reach)
+let sorted=[...xs].sort((a,b)=>a-b),mid=n?(sorted[Math.floor(n/2)]+sorted[Math.floor((n-1)/2)])/2:0
+let stability=n>=5&&mid?xs.filter(x=>x>=mid*.5&&x<=mid*1.5).length/n:null
+add('Стабильность',stability,stability==null?'Нужно от 5 видео и ненулевая медиана':fmt(stability*100)+'% роликов в диапазоне 50–150% медианы ('+fmt(mid)+')')
+let dates=videos.map(v=>Date.parse(v.publishedAt||v.date)).filter(Number.isFinite),now=Number(kit?.at||p.asOf)||Date.now()
+let recent=dates.filter(d=>d<=now&&now-d<=30*86400000).length
+add('Регулярность',dates.length?recent/2:null,dates.length?recent+' за 30 дней к дате анализа · цель 2':'Нет дат')
+let half=Math.floor(n/2),prev=avg(xs.slice(-half)),delta=n>=6&&prev>0?avg(xs.slice(0,half))/prev-1:null
+add('Динамика',delta==null?null:.5+delta,delta==null?'Нужно от 6 роликов и ненулевая база':fmt(100*delta)+'% · сравнение двух групп по '+half+' видео')
+let corpus=[data.description,...videos.map(v=>[v.title,v.tags,v.description].join(' '))].filter(Boolean).join(' ').toLowerCase().replaceAll('ё','е')
+let terms=s=>[...new Set(String(s||'').toLowerCase().replaceAll('ё','е').split(/[,;\n]/).map(x=>x.trim()).filter(Boolean))].slice(0,20)
+let hits=s=>terms(s).filter(x=>corpus.includes(x))
+let forms=kit?.formats||[]
+let hint=({'Обзор':/обзор|тестирую|распаковк/,'Shorts':/#shorts\b|шортс/,'Прямой эфир':/стрим|прямой эфир/})[b.format]
+let confirmed=forms.includes(b.format)
+add('Формат',!b.format||b.format==='Любой'?null:confirmed?1:forms.length?0:hint?.test(corpus)?1:null,confirmed?'Указан автором · '+b.format:forms.length&&b.format&&b.format!=='Любой'?'В списке автора отсутствует':hint?.test(corpus)?'Упоминание в текстах · '+b.format:'Формат не задан или не подтверждён')
+let flags=hits(b.avoid),rivals=hits(b.competitors)
+add('Нежелательные темы',terms(b.avoid).length&&corpus.trim()&&!(!kit&&!videos.length&&!p.description)?+!flags.length:null,flags.length?'Проверьте упоминания: '+flags.join(', '):!terms(b.avoid).length?'Нет ограничений':!corpus.trim()?'Нет текстов':'Заданные фразы в выборке не найдены')
+let known=criteria.filter(c=>c.value!=null),coverage=sum(known.map(c=>c.weight))
+let hasBrief=!![b.brand,b.product,b.aud,b.topic==='Любая'?'':b.topic,b.views,b.avoid].some(Boolean)
+let score=hasBrief&&coverage&&criteria.slice(0,3).some(c=>c.value!=null)?Math.round(100*sum(known.map(c=>c.value*c.weight))/coverage):null
+let strengths=known.filter(c=>c.value>=.8).map(c=>c.label),weak=known.filter(c=>c.value<.5).map(c=>c.label)
+let why=score==null?'Добавьте описание автора и заполните бриф.':[strengths.length?'Сильные стороны — '+strengths.join(', '):'',weak.length?'Обратите внимание — '+weak.join(', '):'',rivals.length?'Упомянуты конкуренты — '+rivals.join(', '):''].filter(Boolean).join('. ')||'Частичное соответствие брифу'
+let comments=valid.filter(v=>v.comments!=null),cv=sum(comments.map(v=>+v.views))
+let signals=['Вирусные видео · '+(mid&&n>=5?fmt(100*xs.filter(x=>x>=3*mid).length/n)+'% с просмотрами от трёх медиан':'мало данных'),'Обсуждения · '+(cv?fmt(1000*sum(comments.map(v=>+v.comments))/cv)+' комментариев на 1 000 просмотров':'нет данных'),'Конкуренты · '+(!terms(b.competitors).length?'список не задан':rivals.join(', ')||'в текстах не найдены')]
+let idea=flags.length||rivals.length?'До размещения проверьте контекст упоминаний и условия эксклюзивности.':({'Продажи':'Покажите продукт в действии и добавьте персональный промокод.','Переходы':'Дайте короткую демонстрацию и ссылку с UTM-меткой.'})[b.goal]||'Начните с узнаваемой ситуации и покажите продукт в кадре.'
+return {...p,source,criteria,coverage,score,why,reach,idea,signals,rivals,content:text.content,risk:weak.join(', ')}
+}
+function weightProfile(b){
+let key=b.priority==='По цели'?b.goal:b.priority
+let map=new Map([['Узнаваемость',[15,15,10,10,20,10,5,5,5,5]],['Продажи',[25,10,20,15,5,5,3,2,10,5]],['Переходы',[15,10,20,20,10,5,5,5,5,5]]])
+return {name:map.has(key)?key:'Баланс',weights:map.get(key)||[20,15,15,10,10,10,5,5,5,5]}
+}
+function baseRank(p,b){
+
+if(p.yt){
+const tokens=s=>[...new Set((String(s||'').toLowerCase().replaceAll('ё','е').match(/[а-яa-z0-9]+/g)||[]).filter(w=>w.length>=3&&!/^\d+$/.test(w)&&!'для или как это что про лет год все при без под над где она они его еще наш ваша ваши люди женщин женщины мужчин мужчины девушки девушка парни возраст молодые аудитория интересы канал видео обзор блог the and for with from'.split(' ').includes(w)))]
+const lexicon={
+'Красота':{'Косметика':'красот космет бьюти beauty cosmet','Макияж':'макияж makeup визаж помад тушь тональн румян консилер lipstick eyeliner','Уход за кожей':'крем сыворот skincare уходов ретинол акне санскрин spf очищени увлажнен','Уход за волосами':'шампун прическ укладк окрашиван волос haircare hairstyle','Парфюмерия':'парфюм аромат духов perfume fragrance','Маникюр':'маникюр ногт nails'},
+'Спорт':{'Фитнес':'спорт фитнес тренир workout fitness gym подтягив кардио атлет','Бег':'бег пробеж марафон кроссов running jogging','Йога':'йога йогу йоги пилатес yoga pilates','Футбол':'футбол soccer football','Велоспорт':'велосипед велоспорт cycling','Силовые тренировки':'штанг бодибилдинг пауэрлифт bodybuilding'},
+'Мода':{'Стиль':'модн мода моду стиль стилист fashion outfit streetwear лукбук lookbook','Гардероб':'одежд гардероб плать джинс юбк обувь шопинг shopping одежд аксессуар'},
+'Еда':{'Рецепты':'еда кулинар кухн готовлю готовим рецепт food cook блюд рецепт ужин завтрак обед паста','Выпечка':'выпечк десерт торт пирог печенье baking cake','Рестораны':'ресторан кафе гастрон restaurant','Питание':'питани диет нутрици калори nutrition'},
+'Технологии':{'Гаджеты':'технолог гаджет смартфон iphone android телефон электроник tech gadget samsung apple планшет','Компьютеры':'ноутбук компьют видеокарт процессор laptop hardware','Программирование':'программир программис python javascript coding разработчик frontend backend','Искусственный интеллект':'нейросет chatgpt openai midjourney нейронк chatbot'},
+'Лайфстайл':{'Повседневная жизнь':'лайфстайл lifestyle влог vlog будни повседнев рутин routine','Путешествия':'путешеств туризм поездк отпуск маршрут отел travel trip vacation','Интерьер':'интерьер декор ремонт квартир уют interior renovation','Семья':'семья семейн родител материнств ребен детск parenting family'},
+'Образование':{'Учёба':'образован учеб универ студен экзамен егэ education study school','Языки':'английск english ielts языков','Наука':'наук научн физик химия биолог science'},
+'Развлечения':{'Игры':'игры играми игров гейминг gameplay gaming minecraft roblox майнкрафт fortnite','Музыка':'музык песн концерт гитар music song remix album','Кино':'кино фильм сериал movie cinema netflix','Юмор':'юмор комед стендап шутк comedy prank'},
+'Бизнес и финансы':{'Финансы':'финанс инвестиц акции бирж бюджет ипотек finance investing','Предпринимательство':'бизнес предприним стартап startup business','Маркетинг':'маркетинг реклам продвижен marketing контентмейкер smm'},
+'Авто':{'Автомобили':'авто машин двигатель электромобил automotive cars'},
+'Психология':{'Саморазвитие':'психолог саморазвит выгоран тревожн мотивац psychology mindfulness'}
+}
+for(let [parent,key] of [['Лайфстайл','Путешествия'],['Лайфстайл','Интерьер'],['Лайфстайл','Семья'],['Развлечения','Игры'],['Развлечения','Кино'],['Развлечения','Музыка']]){
+lexicon[key==='Интерьер'?'Дом и интерьер':key]={[key]:lexicon[parent][key]}
+delete lexicon[parent][key]
+}
+lexicon['Творчество']={'Рисование':'творче рисую рисова художник скетчбук акварел живопис drawing painting','Рукоделие':'поделк рукодел вышив вязани diy handmade'}
+lexicon['Развлечения']['Шоу']='развлечен челлендж challenge'
+const lookup=new Map()
+for(let [family,dict] of Object.entries(lexicon))for(let [interest,roots] of Object.entries(dict))for(let root of roots.split(' '))lookup.set(root,{family,interest})
+const classify=w=>{
+for(let i=w.length;i>=3;i--){
+let root=w.slice(0,i)
+if(root==='крем'&&w.startsWith('кремл'))continue
+if(root==='бег'&&!/^бег(а|у|ом|е|ов|ун|ать|аю|ал|$)/.test(w))continue
+if(lookup.has(root))return lookup.get(root)
+}}
+const prefix=(x,y)=>x===y||(Math.min(x.length,y.length)>=5&&x.slice(0,5)===y.slice(0,5))
+let sources=[],families=new Map(),interests=new Map(),videos=(p.videos||[]).slice(0,30)
+function add(label,id,kind,index){
+if(!label)return
+let words=tokens(String(label).replace(/https?:\/\/\S+/gi,' ').replace(/уход\s+за\s+(?:кожей|лицом)/gi,'$& skincare').replace(/skin\s+care/gi,'skincare'))
+let tags=words.map(classify)
+sources.push({label,id,kind,index,words,tags})
+if(index==null)return
+for(let tag of tags)if(tag){
+for(let [map,key] of [[families,tag.family],[interests,tag.interest]]){
+if(!map.has(key))map.set(key,new Set())
+map.get(key).add(index)
+}
+}
+}
+videos.forEach((v,i)=>{
+add(v.title,v.id,'Заголовок',i)
+add(v.tags,v.id,'Теги',i)
+add(v.description,v.id,'Описание видео',i)
+})
+add(p.name,null,'Название канала')
+add(p.description,null,'Описание канала')
+if(!['Категория не указана','По публикациям'].includes(p.topic))add(p.topic,null,'Категории YouTube')
+const top=map=>[...map].map(([name,ids])=>({name,count:ids.size})).sort((a,b)=>b.count-a.count)
+const content={size:videos.length,topics:top(families).slice(0,5),interests:top(interests).slice(0,8),descriptions:videos.filter(v=>v.description).length,tags:videos.filter(v=>v.tags?.length).length}
+let criteria=[]
+for(const [label,phrase,weight] of [['Тематика',b.topic==='Любая'?'':b.topic,35],['Бренд и продукт',[b.brand,b.product].filter(Boolean).join(' '),40],['Интересы',b.aud,25]]){
+let terms=tokens(String(phrase||'').replace(/уход\s+за\s+(кожей|лицом)/gi,'skincare')).slice(0,50)
+if(!terms.length||!sources.length)continue
+let best=0,proof='',video='',hits=new Set()
+for(let src of sources){
+for(let word of terms){
+let exact=src.words.find(x=>prefix(word,x)),tag=classify(word)
+let related=!exact&&tag&&src.words.find((x,i)=>src.tags[i]?.family===tag.family&&(label==='Тематика'||!['Развлечения','Лайфстайл','Образование','Бизнес и финансы'].includes(tag.family)||src.tags[i]?.interest===tag.interest))
+let points=exact?1:related?(label==='Тематика'?1:.5):0
+if(points&&src.index!=null)hits.add(src.index)
+if(points>best){
+best=points
+let found=exact||related,txt=String(src.label),pos=txt.toLowerCase().replaceAll('ё','е').indexOf(found),start=Math.max(0,pos-32)
+proof=src.kind+' · '+(start?'…':'')+txt.slice(start,start+108)+(txt.length>start+108?'…':'')
+video=src.id||''
+}
+if(points===1)break
+}
+}
+criteria.push({label,weight,value:best,proof,video,hits:hits.size,phrase:String(phrase).slice(0,80)})
+}
+return {criteria,content}
+}
+let eq=(a,b)=>b=='Любая'||a.trim().toLowerCase()==b.trim().toLowerCase()
+let geo=eq(p.city,b.city)||(!p.url&&/^россия$/i.test(b.city.trim())),net=eq(p.net,b.net),topic=eq(p.topic,b.topic)
+let words=s=>String(s).toLowerCase().split(/[^а-яёa-z0-9]+/).filter(w=>w.length>=3).map(w=>w.slice(0,5))
+let match=(s,t)=>words(s).some(w=>words(t).includes(w))
+let aud=match(b.aud,p.aud),brand=match(b.brand+' '+b.product,p.topic+' '+p.aud)
+let parts=[Number(geo)*40+Number(aud)*40+Math.round(p.quality*.2),Number(topic)*60+Number(net)*40,Number(brand)*70+Number(topic)*30,Math.round(60*Math.min(1,p.er/5)+40*Math.min(1,p.views/b.views)),p.price?Math.round(100*Math.min(1,b.budget/p.price)):0]
+let score=Math.round(parts.reduce((a,x,i)=>a+x*[.25,.25,.15,.15,.2][i],0))
+let yes=[],no=[]
+for(let [ok,l] of [[geo,'Регион'],[net,'Площадка'],[topic,'Тематика'],[aud,'Интересы аудитории'],[brand,'Ключевые слова бренда'],[p.price>0&&p.price<=b.budget,'Стоимость'],[p.views>=b.views,'Охват']])(ok?yes:no).push(l)
+let idea=b.format+' · '+p.name+' — '+(b.goal==='Продажи'?'показать применение и дать промокод':b.goal==='Переходы'?'показать результат и предложить перейти по ссылке':'встроить продукт в привычный сюжет автора')+'. Тема — '+p.topic+', продукт — '+b.product+'.'
+return {...p,score,parts,idea,why:yes.join(', ')||'Недостаточно совпадений',risk:no.join(', ')||'Явных расхождений нет'}
+}
+function openOrder(id){cur=db.items.find(o=>o.id==id);chosen=[];let b=cur.data;if(cur.status=='Готово')return results()
+show('Подборка','<p>Статус · '+esc(cur.status)+'</p>'+btn('Назад','cab(adminMode)'))}
+function results(f=false){let b=cur.data;b.results=b.results.map(p=>p.yt?rank(p,b):p);show(cur.id==='Демо'?'Ваша подборка':'Подборка № '+cur.id,'<p>'+esc(b.product||b.results?.[0]?.name)+' · '+esc(b.source)+'</p><small>Выберите авторов для сравнения показателей.</small><details><summary>Бриф</summary>'+[b.brand,b.goal,b.priority,b.format,b.avoid,b.competitors,b.aud,b.city,b.net,b.topic,b.budget?money(b.budget):'',b.views?b.views+' просмотров':'',b.notes].filter(Boolean).map(esc).join(' · ')+'</details><div class=actions>'+(cur.id==='Демо'?btn('Сохранить в кабинете',db.user?'keep()':"auth(true,'keep')"):btn('Кабинет','cab(adminMode)'))+btn(f?'Все авторы':'Избранное ('+b.fav.length+')','results('+!f+')')+btn('Сравнить ('+chosen.length+')','report(true)')+btn('Отчёт','report(false)','go')+btn('Оценить подбор','feedback()')+'</div>'+plan(b.results.filter((_,i)=>chosen.includes(i)))+ (b.results.map((p,i)=>f&&!b.fav.includes(i)?'':'<div class=box><b>'+(p.yt?(p.score==null?'Brand Match · недостаточно данных':'Brand Match · '+Number(p.score)+'% · '+p.criteria.filter(c=>c.value!=null).length+' из 10 · вес данных '+p.coverage+'%')+'</b>'+intro(p)+'<p>'+esc(p.reach)+'</p><p>'+esc(p.why)+'</p>':Number(p.score)+'% Match Score</b>'+intro(p)+'<p>'+Number(p.views)+' просмотров · ER '+Number(p.er)+'% · '+money(p.price)+'</p>')+'<div class=actions>'+btn('Аналитика','detail('+i+')')+btn(b.fav.includes(i)?'♥ Сохранён':'♡ Сохранить','toggle('+i+',true,'+f+')')+btn(chosen.includes(i)?'✓ В сравнении':'+ Сравнить','toggle('+i+',false,'+f+')')+(adminMode?btn('Исключить','removeItem('+i+')'):'')+'</div></div>').join('')||'<p>Пока нет сохранённых авторов.</p>'))}
+async function save(){if(cur.id==="Демо"){localStorage.infloraMatch=JSON.stringify(cur.data);return};if(await api('update',{id:cur.id,data:cur.data}))cur=db.items.find(o=>o.id==cur.id)}
+async function removeItem(i){if(!confirm('Исключить автора из подборки?'))return;cur.data.results.splice(i,1);cur.data.fav=cur.data.fav.filter(j=>j!=i).map(j=>j>i?j-1:j);chosen=[];await save();results()}
+async function toggle(i,f,view){let a=f?cur.data.fav:chosen;if(a.includes(i))a.splice(a.indexOf(i),1);else a.push(i);if(f)await save();let y=dlg.scrollTop;results(view);dlg.scrollTop=y}
+function reasons(p,b){
+const has=k=>String(p.why||'').split(', ').includes(k)
+const tokens=s=>String(s).toLowerCase().split(/[^а-яёa-z0-9]+/).filter(w=>w.length>=3)
+function pairs(left,right){
+const rhs=tokens(right)
+return [...new Set(tokens(left).map(w=>{
+const hit=rhs.find(t=>t===w)||rhs.find(t=>t.slice(0,5)===w.slice(0,5))
+return !hit?'':w===hit?'«'+w+'»':'«'+w+'» → «'+hit+'»'
+}).filter(Boolean))].slice(0,4).join(', ')
+}
+let cards=[],num=n=>Number(n).toLocaleString('ru'),delta=p.views-b.views,left=b.budget-p.price
+if(has('Стоимость')&&left>=0)cards.push(['Стоимость интеграции',money(p.price),'Ваш лимит — '+money(b.budget)+'. '+(left?'В запасе '+money(left)+'.':'Цена точно укладывается в бюджет.')])
+if(has('Охват')&&delta>=0)cards.push(['Средние просмотры',num(p.views),'Цель — '+num(b.views)+'. '+(delta?'У автора на '+num(delta)+' больше.':'Среднее совпадает с целью.')])
+if(has('Регион'))cards.push(['География',p.city,String(p.city).toLowerCase()===String(b.city).trim().toLowerCase()?'Регион аудитории совпадает с вашим запросом.':'Город входит в выбранный регион «'+b.city+'».'])
+if(has('Площадка')&&b.net!=='Любая')cards.push(['Площадка',p.net,'Автор публикует контент на выбранной вами площадке.'])
+if(has('Тематика')&&b.topic!=='Любая')cards.push(['Тематика',p.topic,'Автор ведёт блог по теме из вашего брифа.'])
+let aud=pairs(b.aud,p.aud),brand=pairs([b.brand,b.product].join(' '),p.topic+' '+p.aud)
+if(has('Интересы аудитории')&&aud)cards.push(['Аудитория',aud,'Эти слова из брифа нашлись в описании аудитории автора.'])
+if(has('Ключевые слова бренда')&&brand)cards.push(['Бренд и продукт',brand,'Эти слова из описания бренда или продукта встречаются в теме блога или интересах подписчиков.'])
+return cards
+}
+function matchPanel(p,b){
+let cards=reasons(p,b)
+if(!cards.length)return ''
+return '<div class="matchPanel"><h3>Почему автор подходит</h3><div class="matchGrid">'+cards.map(([label,value,note])=>'<div class="matchItem"><div class="matchTitle"><svg viewBox="0 0 20 20" width="18" height="18" aria-hidden="true"><circle cx="10" cy="10" r="10" fill="#ceeacb"/><path d="M5.5 10l3 3 6-6" fill="none" stroke="#226642" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>'+esc(label)+'</div><strong>'+esc(value)+'</strong><p>'+esc(note)+'</p></div>').join('')+'</div></div>'
+}
+function detail(i,d=false){let p=d?demo[i]:cur.data.results[i];if(p.yt)return show(p.name,ytCard(p,cur.data)+btn('К подборке','results()'));show(p.name,intro(p)+'<div class=box>Просмотры в среднем · '+Number(p.views)+'<br>Вовлечённость · '+Number(p.er)+'%<br>Доля реальных подписчиков · '+Number(p.quality)+'%<br>Интеграция · '+money(p.price)+(p.latest?'<br>Отрыв от среднего · '+(p.latest/p.views).toFixed(1)+'×':'')+'</div><p>'+esc(p.city)+' · '+esc(p.aud)+'</p>'+(d?'<div class=box>Последнее видео · '+p.latest.toLocaleString('ru')+' просмотров</div><small>Демонстрационный профиль</small>'+btn('Начать подбор','start()','go'):'<h3>Match Score · '+Number(p.score)+'%</h3>'+matchPanel(p,cur.data)+explainRisks(p,cur.data)+breakdown(p,i)+(String(p.url).startsWith('https://')?'<a target=_blank rel=noopener href="'+esc(p.url)+'">Профиль ↗</a>':'')+btn('К подборке','results()')))}
+let rows
+function report(compare){if(compare&&chosen.length<2)return alert('Добавьте минимум двух авторов для сравнения')
+let list=cur.data.results.filter((_,i)=>!compare||chosen.includes(i)),avg=list.reduce((s,p)=>s+p.views,0)/list.filter(p=>p.views!=null).length
+rows=[['Автор','Match %','Сеть','Тема','Подписчики','Просмотры','К среднему','ER %','Доля реальных подписчиков, %','Цена ₽','Регион','Аудитория','Совпадения','Проверить','Ссылка','Идея','Анализ Claude'],...list.map(p=>[p.name,p.score,p.net,p.topic,p.subs,p.views,avg?Math.round((p.views/avg-1)*100)+'%':'—',p.er,p.quality,p.price,p.city,p.aud,p.yt?p.why:reasons(p,cur.data).map(([label,v,n])=>label+' · '+v+'. '+n).join(' ')||'Нет явных совпадений',p.yt?p.risk:warnings(p,cur.data).map(x=>x.join(' — ')).join(' ')||'Нет расхождений',p.url||'Демо',p.idea||'',p.analysis?.review||''])]
+if(list[0]?.yt)rows=[['Канал','Brand Match, %','Подписчики','Средние просмотры','ER, %','Видео в выборке','Категории','Совпадения','Ссылка'],...list.map(p=>[p.name,p.score??'—',p.subs??'—',p.views??'—',p.er??'—',p.videos.length,p.topic,p.why,p.url])]
+if(list[0]?.yt){
+rows[0].push('Приоритет','Источник оценки','Вес данных, %','Идея',...list[0].criteria.map(c=>c.label+' · '+c.weight+'%'))
+let model=list.find(p=>p.criteria.length)
+if(model&&!list[0].criteria.length)rows[0].push(...model.criteria.map(c=>c.label+' · '+c.weight+'%'))
+list.forEach((p,i)=>rows[i+1].push(weightProfile(cur.data).name,p.source||'—',p.coverage,p.idea,...(model?.criteria||[]).map((_,j)=>p.criteria[j]?.value==null?'—':Math.round(100*p.criteria[j].value))))
+}
+if(list[0]?.yt&&list.every(p=>p.analytics)){
+rows[0].push(...ytInsights(list[0]).metrics.map(x=>x[0]+' · Inflora'))
+list.forEach((p,i)=>rows[i+1].push(...ytInsights(p).metrics.map(x=>x[1])))
+}
+show(compare?'Сравнение':cur.id==='Демо'?'Отчёт YouTube':'Отчёт № '+cur.id,'<p>'+esc(cur.data.product)+' · '+esc(cur.data.source)+' · Средние просмотры по списку '+(isFinite(avg)?Math.round(avg):'—')+'</p>'+plan(list)+'<div style="overflow:auto;max-width:100%"><table>'+rows[0].map((k,j)=>'<tr><th>'+k+'</th>'+rows.slice(1).map(r=>'<td>'+esc(r[j])+'</td>').join('')+'</tr>').join('')+'</table></div><div class=actions>'+btn('Назад','results()')+btn('PDF / Печать','window.print()')+btn('Excel','excel()','go')+'</div>',true)}
+function excel(){let xml='<?xml version="1.0" encoding="UTF-8"?><?mso-application progid="Excel.Sheet"?><Workbook xmlns="urn:schemas-microsoft-com:office:spreadsheet" xmlns:ss="urn:schemas-microsoft-com:office:spreadsheet"><Worksheet ss:Name="Inflora"><Table><Column ss:Width="130" ss:Span="14"/>'+rows.map(r=>'<Row>'+r.map(v=>'<Cell><Data ss:Type="'+(typeof v=='number'?'Number':'String')+'">'+esc(v)+'</Data></Cell>').join('')+'</Row>').join('')+'</Table></Worksheet></Workbook>',a=document.createElement('a');a.href=URL.createObjectURL(new Blob([xml],{type:'application/vnd.ms-excel'}));a.download='Inflora-'+cur.id+'.xml';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),5000)}
+function previous(){try{let b=JSON.parse(localStorage.infloraMatch||'null');if(!b)return null
+let valid=b.results.filter(p=>p.yt||p.net==='YouTube'&&p.url)
+if(!valid.length)return null
+if(valid.length!==b.results.length)b.fav=valid.flatMap((p,i)=>b.fav.includes(b.results.indexOf(p))?[i]:[])
+b.net='YouTube'
+return {...b,results:valid}}catch{return null}}
+function goDiscovery(){dlg.close();if(!db.discovery)return cab();advancedSearch.open=true;discoverPanel.scrollIntoView({block:'center'});discTopic.focus()}
+function updateAccess(){
+advancedSearch.hidden=!!db.user&&!db.discovery;discInvite.hidden=!!db.user
+discoverPanel.hidden=!(db.user&&db.discovery)
+let used=!!localStorage.infloraUsed
+accessInfo.innerHTML=db.user?'<span>∞</span> Безлимитные подборки · '+esc(db.user.name):used?'<span>✓</span> Пробный подбор использован. Войдите для безлимитного доступа.':'<span>1</span> Один подбор без регистрации. После входа — без ограничений.'
+if(previous())accessInfo.innerHTML+=btn('Открыть первую подборку ↗','restoreGuest()','link')
+brief.querySelector(':scope > button.go').formNoValidate=!!(!db.user&&used)
+brief.querySelector(':scope > button.go').textContent=db.user?'Получить подборку →':used?'Войти для подбора →':'Получить подборку бесплатно →'
+}
+window.addEventListener('storage',e=>{if(e.key==='infloraUsed'||e.key==='infloraMatch')updateAccess()})
+function restoreGuest(){let data=previous();if(!data)return;cur={id:'Демо',data};chosen=[];adminMode=false;results()}
+function limitDialog(){
+show('Первый подбор уже готов','<p>Для новых подборок войдите в аккаунт или зарегистрируйтесь. Это бесплатно. Заполненный бриф останется на странице.</p>'+btn('Создать аккаунт','auth(true,\'resumeBrief\')','go')+btn('Уже есть аккаунт · Войти','auth(false,\'resumeBrief\')')+(previous()?btn('Открыть первую подборку','restoreGuest()','link'):''))
+}
+function resumeBrief(){dlg.close();if(brief.checkValidity())brief.requestSubmit();else start()}
+async function trial(b,pool){
+if(!localStorage.infloraGuest)localStorage.infloraGuest=crypto.randomUUID()
+let res=await fetch('/api',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({action:'trial',id:localStorage.infloraGuest,data:{brief:b,pool}})})
+let reply=await res.json()
+if(reply.error)return alert(reply.error)
+if(reply.limit){localStorage.infloraUsed='1';updateAccess();return limitDialog()}
+if(!reply.results?.length)throw Error()
+b.results=reply.results
+localStorage.infloraMatch=JSON.stringify(b);localStorage.infloraUsed='1'
+updateAccess();restoreGuest()
+}
+function plan(list){
+if(!list.length)return ''
+if(list.some(p=>p.yt))return '<small>Для Brand Match учитываем доступные критерии брифа. Стоимость и CPM недоступны без цены от автора.</small>';
+let total=list.reduce((s,p)=>s+Number(p.price),0),views=list.reduce((s,p)=>s+Number(p.views),0)
+return '<div class=plan><strong>Медиаплан · '+list.length+'</strong><div><div>Бюджет<b>'+money(total)+'</b></div><div>Просмотры<b>'+views.toLocaleString('ru')+'</b></div><div>CPM<b>'+(views?money(Math.round(total*1000/views)):'—')+'</b></div></div><small>По одной интеграции у каждого. Сумма средних просмотров без учёта пересечения аудиторий. CPM — стоимость 1 000 просмотров.</small></div>'
+}
+
+updateAccess();if(location.hash.startsWith('#reset='))resetScreen(location.hash.slice(7));else if(localStorage.sid)api('me')
+</script></html>
